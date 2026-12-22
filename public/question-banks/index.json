@@ -1,0 +1,9 @@
+{
+  "banks": [
+    {
+      "subject": "Pháp luật đại cương",
+      "examType": "Giữa kỳ",
+      "file": "/question-banks/phap-luat-dai-cuong/giua-ky.json"
+    }
+  ]
+}

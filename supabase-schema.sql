@@ -1,0 +1,36 @@
+-- Run this script once in Supabase Dashboard > SQL Editor.
+-- Each signed-in user can read and modify only their own study state.
+
+create table if not exists public.user_question_state (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  question_id text not null,
+  selected text[] not null default '{}',
+  status text not null default 'unanswered'
+    check (status in ('unanswered', 'correct', 'wrong', 'skipped')),
+  bookmarked boolean not null default false,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, question_id)
+);
+
+alter table public.user_question_state enable row level security;
+
+drop policy if exists "Users can read their own question state" on public.user_question_state;
+create policy "Users can read their own question state"
+  on public.user_question_state for select
+  using (auth.uid() = user_id);
+
+drop policy if exists "Users can insert their own question state" on public.user_question_state;
+create policy "Users can insert their own question state"
+  on public.user_question_state for insert
+  with check (auth.uid() = user_id);
+
+drop policy if exists "Users can update their own question state" on public.user_question_state;
+create policy "Users can update their own question state"
+  on public.user_question_state for update
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
+drop policy if exists "Users can delete their own question state" on public.user_question_state;
+create policy "Users can delete their own question state"
+  on public.user_question_state for delete
+  using (auth.uid() = user_id);

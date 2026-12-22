@@ -5,7 +5,7 @@
 
 :root{--font-scale:1}
 .toolBtn{border:1px solid #e5e8ef;background:#fff;color:#59647a;border-radius:9px;padding:8px 11px;font:600 12px 'DM Sans';cursor:pointer}
-.main p,.main small,.main label,.main button,.main input,.main select,.sidebar nav button,.sideFoot,.eyebrow,.pill,.status,td,th{font-size:calc(1em * var(--font-scale,1))}
+.main p,.main small,.main label,.main button,.main input,.main select,.sidebar nav button,.sideFoot,.eyebrow,.pill,.status,td,th{font-size:calc(12px * var(--font-scale,1))}
 .questionText{font-size:calc(20px * var(--font-scale,1))}
 .option{font-size:calc(15px * var(--font-scale,1))}
 .explain,.explain p{font-size:calc(13px * var(--font-scale,1))}

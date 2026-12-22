@@ -1517,5 +1517,315 @@
     "explanation": "Đáp án A. Khoản 3 Điều 47 Luật Khám bệnh, chữa bệnh 2023 quy định nghĩa vụ chấp hành quyết định luân phiên có thời hạn. Ngoại lệ áp dụng với người đang mang thai hoặc nuôi con dưới 24 tháng tuổi, trừ trường hợp tự nguyện. Con của bác sỹ Duy đã 30 tháng tuổi nên không thuộc ngoại lệ nêu trên; việc chưa đăng ký tại nơi đến không tự nó loại trừ nghĩa vụ chấp hành quyết định luân phiên.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 10; khoản 3 Điều 47 Luật Khám bệnh, chữa bệnh 2023",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền từ chối khám bệnh, chữa bệnh",
+    "question": "Đang chờ khám, anh K (người nhà người bệnh) chửi bới và dọa đánh bác sỹ M vì cho rằng phải chờ lâu. Bác sỹ M đã từ chối khám cho người bệnh và đề nghị bác sỹ trực lãnh đạo bố trí người khác khám thay. Theo Luật Khám bệnh, chữa bệnh năm 2023, việc bác sỹ M từ chối khám là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng, vì thân nhân của người bệnh đã xâm phạm danh dự của bác sỹ M."
+      },
+      {
+        "id": "B",
+        "text": "Sai, vì bác sỹ M không thuộc trường hợp được từ chối khám bệnh theo Luật."
+      },
+      {
+        "id": "C",
+        "text": "Đúng, vì bác sỹ M đã báo người trực lãnh đạo bố trí người hành nghề khác."
+      },
+      {
+        "id": "D",
+        "text": "Sai, vì người hành nghề không được từ chối khám bệnh trong mọi trường hợp."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án dự kiến B. Điều 40 Luật Khám bệnh, chữa bệnh 2023 quy định các trường hợp người hành nghề được từ chối, trong đó khoản 3 nói đến hành vi xâm phạm thân thể, sức khỏe, tính mạng của người hành nghề khi đang thực hiện nhiệm vụ. Dữ kiện chỉ nêu lời chửi bới và đe dọa, chưa nêu hành vi xâm phạm thực tế; việc xúc phạm danh dự đơn thuần cũng không phải căn cứ độc lập theo khoản này. Tuy nhiên, Điều 43 cho phép người hành nghề tạm rời nơi làm việc khi bị đe dọa đến sức khỏe, tính mạng và phải báo ngay người phụ trách cùng cơ quan công an/chính quyền gần nhất. Cần đối chiếu cách hiểu của giảng viên về mức độ đe dọa trong tình huống.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 1; Điều 40 và khoản 3 Điều 43 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D12-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các hình thức thực hiện pháp luật",
+    "question": "Do kinh doanh không có lãi, Phòng khám X làm văn bản đề nghị Sở Y tế thu hồi giấy phép hoạt động. Hành vi của Phòng khám X là hình thức thực hiện pháp luật nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuân thủ pháp luật."
+      },
+      {
+        "id": "B",
+        "text": "Sử dụng pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Áp dụng pháp luật."
+      },
+      {
+        "id": "D",
+        "text": "Thi hành pháp luật."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Sử dụng pháp luật là việc chủ thể chủ động thực hiện quyền mà pháp luật cho phép. Phòng khám chủ động đề nghị cơ quan có thẩm quyền thu hồi giấy phép hoạt động là thực hiện quyền đề nghị của mình, không phải cơ quan nhà nước áp dụng pháp luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 2",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Mặt chủ quan của vi phạm pháp luật",
+    "question": "Điều dưỡng L bị trưởng khoa phê bình nặng nề trước cuộc họp toàn khoa nên rất bực tức. Vài ngày sau, L sửa kết quả xét nghiệm trong hồ sơ bệnh án của người bệnh do trưởng khoa trực tiếp điều trị, muốn trưởng khoa chẩn đoán sai và bị xem xét kỷ luật. Hậu quả là điều trị sai hướng, phải kéo dài thời gian nằm viện thêm 10 ngày. Dữ kiện nào thể hiện động cơ vi phạm của L?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Người bệnh bị điều trị sai, phải nằm viện thêm 10 ngày."
+      },
+      {
+        "id": "B",
+        "text": "Muốn trưởng khoa chẩn đoán sai để bị xem xét kỷ luật."
+      },
+      {
+        "id": "C",
+        "text": "Bực tức vì bị trưởng khoa phê bình trước cuộc họp toàn khoa."
+      },
+      {
+        "id": "D",
+        "text": "Sửa kết quả xét nghiệm trong hồ sơ bệnh án của người bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Động cơ là động lực tâm lý thúc đẩy chủ thể thực hiện hành vi; cảm giác bực tức vì bị phê bình là động cơ trong tình huống. Mong muốn trưởng khoa chẩn đoán sai và bị kỷ luật thể hiện mục đích; sửa kết quả xét nghiệm là hành vi; kéo dài thời gian nằm viện là hậu quả.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 3",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Người đại diện của người bệnh",
+    "question": "Bà Hoa (70 tuổi) bị đột quỵ, hôn mê, trước đó không có văn bản thể hiện nguyện vọng về khám bệnh, chữa bệnh và không ủy quyền cho ai. Chồng và ba người con thống nhất chọn người con gái út làm người đại diện. Bác sỹ chỉ định can thiệp đặt stent (không phải cấp cứu khẩn cấp). Theo Luật Khám bệnh, chữa bệnh năm 2023, ai quyết định việc can thiệp?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chồng và cả ba người con cùng ký đồng ý can thiệp."
+      },
+      {
+        "id": "B",
+        "text": "Chồng bà Hoa, vì đây là người đại diện đương nhiên."
+      },
+      {
+        "id": "C",
+        "text": "Người chịu trách nhiệm chuyên môn của bệnh viện."
+      },
+      {
+        "id": "D",
+        "text": "Con gái út, người do các thành viên gia đình lựa chọn."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khi người bệnh thành niên không thể tự lựa chọn người đại diện và không có ủy quyền trước đó, thành viên gia đình lựa chọn một người đại diện theo điểm b khoản 2 Điều 8 Luật Khám bệnh, chữa bệnh 2023. Gia đình đã thống nhất chọn con gái út nên người này thực hiện quyền, nghĩa vụ đại diện và quyết định việc can thiệp không thuộc tình huống cấp cứu khẩn cấp.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 4; điểm b khoản 2 Điều 8 và Điều 65 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hội chẩn",
+    "question": "Ông P điều trị viêm phổi tại khoa Nội, Bệnh viện K. Diễn biến: (1) Ngày thứ 5, bệnh xấu đi nhưng bác sỹ điều trị Q cho rằng vẫn trong khả năng nên chưa hội chẩn; (2) Ngày thứ 8, khoa Nội hội chẩn từ xa với chuyên gia tuyến trên; (3) Kết thúc hội chẩn, các bên chỉ trao đổi bằng lời, không lập văn bản; (4) Chuyên gia tuyến trên trực tiếp quyết định phác đồ mới, bác sỹ Q chỉ ghi nhận và thực hiện; (5) Điều trị theo phác đồ mới không tiến triển, khoa Nội đề nghị hội chẩn toàn bệnh viện. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu hoạt động vi phạm quy định về hội chẩn?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (3 hoạt động). (1) Bệnh diễn biến xấu là căn cứ phải hội chẩn theo khoản 1 Điều 64; (3) kết quả hội chẩn phải được thể hiện bằng văn bản và lưu hồ sơ; (4) người hành nghề trực tiếp khám, chữa bệnh mới là người đưa ra quyết định chẩn đoán, điều trị trên cơ sở kết quả hội chẩn. (2) hội chẩn từ xa là phương thức được luật cho phép; (5) đề nghị hội chẩn toàn cơ sở khi bệnh không tiến triển là phù hợp.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 5; Điều 64 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Từ chối chuyển cơ sở khám bệnh, chữa bệnh",
+    "question": "Anh V bị tai nạn giao thông, hôn mê do chấn thương sọ não nặng, được đưa vào Bệnh viện K. Tình trạng vượt quá khả năng chuyên môn của bệnh viện. Bệnh viện đã sơ cứu, cấp cứu ban đầu và đề nghị chuyển V lên tuyến trên. Vợ anh V là người đại diện, được tư vấn đầy đủ nhưng từ chối chuyển viện vì “ở đây gần nhà”. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện cần xử lý như thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cho anh V ra viện, vì người đại diện đã từ chối chỉ định chuyên môn của bệnh viện."
+      },
+      {
+        "id": "B",
+        "text": "Người trực lãnh đạo quyết định chuyển viện, vì đây là trường hợp cấp cứu khẩn cấp."
+      },
+      {
+        "id": "C",
+        "text": "Đề nghị công an cấp xã can thiệp, buộc vợ anh V đồng ý chuyển anh lên tuyến trên."
+      },
+      {
+        "id": "D",
+        "text": "Yêu cầu vợ anh V cam kết bằng văn bản, tiếp tục cấp cứu, theo dõi trong khả năng."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Cơ sở phải sơ cứu, cấp cứu và tư vấn rõ nguy cơ khi bệnh vượt quá khả năng chuyên môn. Nếu người đại diện từ chối chuyển viện, cần ghi nhận ý kiến và cam kết bằng văn bản, đồng thời tiếp tục cấp cứu, theo dõi và chăm sóc trong phạm vi khả năng; không tự ý cho người bệnh ra viện hoặc dùng biện pháp cưỡng ép không có căn cứ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 6",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D12-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Thực hành trước khi kiểm tra năng lực hành nghề",
+    "question": "Theo Luật Khám bệnh, chữa bệnh năm 2023 và Nghị định 96/2023/NĐ-CP, trường hợp nào không bắt buộc phải thực hành khám bệnh, chữa bệnh trước khi kiểm tra đánh giá năng lực hành nghề?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đã hoàn thành kỳ thực tập tốt nghiệp tại bệnh viện."
+      },
+      {
+        "id": "B",
+        "text": "Đã hoàn thành chương trình đào tạo chuyên khoa."
+      },
+      {
+        "id": "C",
+        "text": "Đã tốt nghiệp ngành bác sỹ y khoa tại nước ngoài."
+      },
+      {
+        "id": "D",
+        "text": "Đã tốt nghiệp bác sỹ y khoa với hạng bằng xuất sắc."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Theo điểm b khoản 1 Điều 10 Nghị định 96/2023/NĐ-CP, người tiếp tục học chuyên khoa và hoàn thành đào tạo chuyên khoa có thể đề nghị cấp mới giấy phép hành nghề với phạm vi chuyên khoa mà không phải thực hành trước đó, nhưng vẫn phải tham gia kiểm tra đánh giá năng lực và đạt yêu cầu. Tốt nghiệp ở nước ngoài hoặc xếp loại xuất sắc tự thân không tạo ra ngoại lệ này.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 7; điểm b khoản 1 Điều 10 Nghị định 96/2023/NĐ-CP",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Đăng ký hành nghề",
+    "question": "Bác sỹ H đã đăng ký hành nghề tại Bệnh viện tỉnh A. Theo Luật Khám bệnh, chữa bệnh năm 2023, trường hợp nào bác sỹ H phải đăng ký hành nghề?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chuyển giao kỹ thuật mổ nội soi 01 tuần tại một Trung tâm y tế khu vực."
+      },
+      {
+        "id": "B",
+        "text": "Tham gia khám bệnh, chữa bệnh nhân đạo theo đợt 03 ngày ở vùng cao."
+      },
+      {
+        "id": "C",
+        "text": "Làm thêm vào buổi tối các ngày trong tuần tại một phòng khám tư nhân."
+      },
+      {
+        "id": "D",
+        "text": "Được Sở Y tế điều động tham gia chống dịch bệnh truyền nhiễm nhóm A."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Khoản 3 Điều 36 Luật Khám bệnh, chữa bệnh 2023 miễn đăng ký hành nghề đối với hỗ trợ/chuyển giao kỹ thuật trong thời gian ngắn hạn, khám chữa bệnh nhân đạo theo đợt và trường hợp được huy động, điều động chống dịch nhóm A. Làm thêm thường xuyên tại phòng khám tư là hành nghề tại cơ sở thứ hai, phải đăng ký và không được trùng thời gian.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 8; khoản 1 và khoản 3 Điều 36 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Bảo hiểm trách nhiệm nghề nghiệp",
+    "question": "Bệnh viện K tham gia bảo hiểm trách nhiệm nghề nghiệp từ ngày 01/01/2026 đến 31/12/2026. Theo Luật Khám bệnh, chữa bệnh năm 2023, chi phí nào không được doanh nghiệp bảo hiểm chi trả?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí bồi thường cho nhiễm trùng do người bệnh tự rút ống dẫn lưu tháng 8/2026."
+      },
+      {
+        "id": "B",
+        "text": "Chi phí bồi thường cho tai biến xảy ra tháng 11/2026, đến tháng 3/2027 mới bị kiện."
+      },
+      {
+        "id": "C",
+        "text": "Chi phí thuê luật sư khi bệnh viện bị kiện về tai biến xảy ra tháng 5/2026."
+      },
+      {
+        "id": "D",
+        "text": "Chi phí bồi thường cho tai biến do bác sỹ tiêm nhầm thuốc vào tháng 3/2026."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điều 103 Luật Khám bệnh, chữa bệnh 2023 quy định bảo hiểm chi trả chi phí bồi thường đối với tai biến y khoa xảy ra trong thời hạn bảo hiểm và chi phí khiếu kiện pháp lý liên quan, trừ trường hợp tại điểm d khoản 2 Điều 100. Tai biến do người bệnh tự gây ra thuộc trường hợp loại trừ; các tai biến còn lại xảy ra trong thời hạn bảo hiểm, dù việc kiện tụng diễn ra sau đó.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 9; Điều 100 và Điều 103 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D12-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Chính thể nhà nước",
+    "question": "Nhà nước Z có Nhà vua là nguyên thủ quốc gia, kế vị theo phương thức thế tập; Nghị viện do cử tri bầu ra; Chính phủ do đảng chiếm đa số ghế trong Nghị viện thành lập và chịu trách nhiệm trước Nghị viện. Chính thể của nhà nước Z là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quân chủ hạn chế."
+      },
+      {
+        "id": "B",
+        "text": "Quân chủ tuyệt đối."
+      },
+      {
+        "id": "C",
+        "text": "Cộng hòa đại nghị."
+      },
+      {
+        "id": "D",
+        "text": "Cộng hòa tổng thống."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Nguyên thủ quốc gia là vua và quyền kế vị theo thế tập cho thấy hình thức quân chủ. Nghị viện được bầu và Chính phủ chịu trách nhiệm trước Nghị viện cho thấy quyền lực nhà vua bị giới hạn bởi cơ chế đại diện, nên là quân chủ hạn chế (quân chủ lập hiến), không phải quân chủ tuyệt đối.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 10",
+    "needsReview": false
   }
 ]

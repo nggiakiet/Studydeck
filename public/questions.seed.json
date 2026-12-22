@@ -2137,5 +2137,315 @@
     "explanation": "Đáp án A. Điểm b khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023 quy định khi người bệnh tử vong tại cơ sở mà không có người nhận hoặc thân nhân từ chối tiếp nhận, cơ sở phải thông báo UBND cấp xã nơi đặt trụ sở trong vòng 24 giờ kể từ khi người bệnh tử vong. UBND cấp xã có trách nhiệm tiếp nhận và tổ chức mai táng trong thời hạn chậm nhất 48 giờ kể từ khi nhận thông báo.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 10; khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Trách nhiệm của cơ sở khám bệnh, chữa bệnh",
+    "question": "Việc nào Bệnh viện tư nhân X thực hiện đúng và đủ trách nhiệm của cơ sở khám bệnh, chữa bệnh theo Luật Khám bệnh, chữa bệnh năm 2023?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Công khai danh sách người hành nghề và giờ làm việc chung của bệnh viện."
+      },
+      {
+        "id": "B",
+        "text": "Chuyển viện theo yêu cầu của người nhà khi Giám đốc bệnh viện đã đồng ý."
+      },
+      {
+        "id": "C",
+        "text": "Mua bảo hiểm trách nhiệm nghề nghiệp khi Hội đồng quản trị thấy cần thiết."
+      },
+      {
+        "id": "D",
+        "text": "Thông báo công an trên địa bàn nhằm bảo vệ người bệnh bị chồng bạo hành."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khoản 9 Điều 60 Luật Khám bệnh, chữa bệnh 2023 quy định cơ sở phải tổ chức lực lượng bảo vệ và phối hợp với cơ quan công an để triển khai biện pháp bảo vệ người bệnh là người bị bạo lực, xâm hại. Bảo hiểm trách nhiệm nghề nghiệp không phải việc tùy nghi theo quyết định của Hội đồng quản trị; chuyển viện theo yêu cầu cần sự đồng ý của người hành nghề trực tiếp điều trị hoặc người trực lâm sàng, không chỉ cần Giám đốc đồng ý.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 1; khoản 9, khoản 10 Điều 60 và Điều 103 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hội chẩn",
+    "question": "Người bệnh K điều trị tại Bệnh viện tỉnh H 10 ngày nhưng bệnh diễn biến xấu. Bệnh viện H tổ chức hội chẩn từ xa với Bệnh viện Trung ương; giáo sư chủ trì đề xuất phẫu thuật. Bác sỹ T (người trực tiếp điều trị) đánh giá người bệnh chưa đủ điều kiện phẫu thuật. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "T phải thực hiện phương án phẫu thuật do giáo sư chủ trì hội chẩn đề xuất."
+      },
+      {
+        "id": "B",
+        "text": "Biên bản hội chẩn từ xa do Bệnh viện Trung ương lưu giữ, Bệnh viện H không lưu."
+      },
+      {
+        "id": "C",
+        "text": "T phải tự đưa ra quyết định điều trị phù hợp trên cơ sở kết quả hội chẩn."
+      },
+      {
+        "id": "D",
+        "text": "Người chịu trách nhiệm chuyên môn của Bệnh viện H quyết định phương án."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Khoản 4 Điều 64 Luật Khám bệnh, chữa bệnh 2023 quy định trên cơ sở kết quả hội chẩn, người hành nghề trực tiếp khám bệnh, chữa bệnh đưa ra quyết định chẩn đoán, điều trị phù hợp cho người bệnh. Hội chẩn có tính chất chuyên môn hỗ trợ; giáo sư chủ trì không thay thế trách nhiệm quyết định của bác sỹ trực tiếp điều trị.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 2; Điều 64 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Nguyện vọng khám bệnh, chữa bệnh được thể hiện trước",
+    "question": "Ông M (72 tuổi) bị Alzheimer giai đoạn muộn, không còn khả năng nhận thức, nay bị gãy cổ xương đùi, cần phẫu thuật thay khớp háng. Hai năm trước, khi còn minh mẫn, ông đã ký giấy có chứng thực, nêu rõ: nếu sau này mất minh mẫn thì đồng ý mọi phẫu thuật cần thiết. Con gái (người thân duy nhất) phản đối vì sợ rủi ro gây mê. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện xử lý thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoãn phẫu thuật đến khi Tòa án chỉ định người giám hộ cho ông M."
+      },
+      {
+        "id": "B",
+        "text": "Phẫu thuật cho ông M theo nguyện vọng ông đã thể hiện trước đó."
+      },
+      {
+        "id": "C",
+        "text": "Không phẫu thuật vì người đại diện của ông M đã không đồng ý."
+      },
+      {
+        "id": "D",
+        "text": "Người chịu trách nhiệm chuyên môn quyết định sau khi hội chẩn."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án dự kiến B. Tình huống đặt trọng tâm vào ý chí của người bệnh được thể hiện khi còn minh mẫn và có văn bản chứng thực trước khi mất khả năng nhận thức. Cần ưu tiên tôn trọng nguyện vọng đã được thể hiện trước đó; người thân không thể tự ý phủ nhận ý chí hợp lệ của người bệnh chỉ vì lo ngại chủ quan. Tuy nhiên, cần đối chiếu điều kiện và hiệu lực pháp lý cụ thể của văn bản theo quy định về đại diện và đồng ý phẫu thuật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 3",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D20-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền tiếp cận hồ sơ bệnh án",
+    "question": "Ông Bình có vợ và hai con đã trưởng thành, nhưng ông chọn anh Hùng (bạn thân) làm người đại diện của mình trong khám bệnh, chữa bệnh tại Bệnh viện X. Sau khi ông Bình ra viện, hồ sơ bệnh án đã được chuyển lưu trữ. Anh Hùng đề nghị khai thác hồ sơ. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện giải quyết thế nào là đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cung cấp bản tóm tắt hồ sơ bệnh án cho anh Hùng khi có yêu cầu bằng văn bản."
+      },
+      {
+        "id": "B",
+        "text": "Cung cấp bản tóm tắt cho cả anh Hùng và vợ ông Bình với tư cách đồng đại diện."
+      },
+      {
+        "id": "C",
+        "text": "Từ chối, do ông Bình đã có vợ, con nên anh Hùng không thể là người đại diện."
+      },
+      {
+        "id": "D",
+        "text": "Cho anh Hùng đọc, sao chụp hồ sơ bệnh án khi anh có yêu cầu bằng văn bản."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Người bệnh thành niên có quyền tự lựa chọn người đại diện; người được lựa chọn không bắt buộc phải là thân nhân. Tuy nhiên, theo điểm đ khoản 4 Điều 69 kết hợp điểm a khoản 2 Điều 8 Luật Khám bệnh, chữa bệnh 2023, người đại diện do người bệnh tự lựa chọn được cung cấp bản tóm tắt hồ sơ bệnh án khi có yêu cầu bằng văn bản, không mặc nhiên có quyền sao chụp toàn bộ hồ sơ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 4; điểm a khoản 2 Điều 8 và khoản 4 Điều 69 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Trực khám bệnh, chữa bệnh",
+    "question": "Xét các cơ sở: (1) Bệnh viện đa khoa; (2) Phòng khám đa khoa có giường lưu; (3) Phòng khám chuyên khoa da liễu chỉ khám ngoại trú, không có giường lưu; (4) Cơ sở cấp cứu ngoại viện; (5) Cơ sở dịch vụ cận lâm sàng không có giường bệnh; (6) Trạm y tế xã có giường lưu. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu cơ sở phải tổ chức trực khám bệnh, chữa bệnh liên tục, kể cả ngày nghỉ, lễ, Tết?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (4 cơ sở). Khoản 1 Điều 70 yêu cầu tổ chức trực liên tục đối với cơ sở có giường nội trú, cơ sở có giường lưu để theo dõi, điều trị và cơ sở cấp cứu ngoại viện. Các cơ sở thuộc nhóm này là (1), (2), (4), (6). Phòng khám ngoại trú không có giường lưu và cơ sở cận lâm sàng không có giường bệnh không thuộc nhóm được nêu.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 5; khoản 1 Điều 70 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Nguyên tắc xử lý vi phạm pháp luật",
+    "question": "Mỗi trường hợp sau chỉ có một hành vi vi phạm. Trường hợp nào áp dụng trách nhiệm pháp lý không đúng nguyên tắc?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lái xe say rượu gây chết người, bị phạt tù và phải bồi thường cho gia đình nạn nhân."
+      },
+      {
+        "id": "B",
+        "text": "Người bán thuốc giả bị phạt tiền hành chính, sau đó bị Tòa án phạt tù vì chính hành vi này."
+      },
+      {
+        "id": "C",
+        "text": "Nhà thuốc bán thuốc hết hạn sử dụng bị phạt tiền và bị buộc tiêu hủy số thuốc này."
+      },
+      {
+        "id": "D",
+        "text": "Người vượt đèn đỏ bị phạt tiền và bị tước quyền sử dụng giấy phép lái xe có thời hạn."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Một hành vi vi phạm không bị xử phạt hành chính nếu hành vi đó đã cấu thành tội phạm và bị xử lý hình sự; không được đồng thời xử lý cùng một hành vi theo hai chế độ trách nhiệm hành chính và hình sự. Các trường hợp còn lại có thể đồng thời phát sinh trách nhiệm hình sự và dân sự, hoặc hình thức xử phạt chính kèm biện pháp khắc phục/hình thức bổ sung theo luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 6; Luật Xử lý vi phạm hành chính và Bộ luật Hình sự",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử lý trường hợp tử vong",
+    "question": "Một người đàn ông vô gia cư, không có giấy tờ tùy thân, được người dân đưa vào Bệnh viện X cấp cứu. Sau 2 ngày điều trị, người này tử vong; bệnh viện không tìm được thân nhân và không có ai đến nhận thi thể. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện xử lý thế nào là đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảo quản thi thể tại nhà đại thể cho đến khi xác định được thân nhân."
+      },
+      {
+        "id": "B",
+        "text": "Tự tổ chức mai táng người bệnh trong vòng 48 giờ kể từ khi tử vong."
+      },
+      {
+        "id": "C",
+        "text": "Thông báo UBND cấp xã nơi phát hiện người bệnh trong vòng 24 giờ."
+      },
+      {
+        "id": "D",
+        "text": "Thông báo UBND cấp xã nơi bệnh viện đặt trụ sở trong vòng 24 giờ."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Điểm b khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023 quy định khi người bệnh tử vong tại cơ sở mà không có người nhận thi thể, cơ sở phải thông báo UBND cấp xã nơi đặt trụ sở trong vòng 24 giờ kể từ khi tử vong. UBND cấp xã tiếp nhận thi thể và tổ chức mai táng trong thời hạn chậm nhất 48 giờ kể từ khi nhận thông báo.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 7; khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Áp dụng các quy định của Luật Khám bệnh, chữa bệnh",
+    "question": "Có bao nhiêu trường hợp dưới đây giải quyết đúng quy định của Luật Khám bệnh, chữa bệnh năm 2023? (1) Sinh viên y khoa năm thứ sáu, chưa có giấy phép hành nghề, cấp cứu người bị tai nạn giao thông trên đường; (2) Bác sỹ ghi tên thực phẩm chức năng bổ gan vào đơn thuốc của người bệnh viêm gan B; (3) Bác sỹ nữ nuôi con 20 tháng tuổi xin không tham gia đợt luân phiên về trạm y tế xã; (4) Trạm y tế xã cho người bệnh nằm giường lưu 4 ngày để theo dõi, dù địa phương không có thiên tai, dịch bệnh; (5) Bị người nhà người bệnh cầm ghế dọa đánh, bác sỹ tạm rời phòng khám, báo ngay người trực lãnh đạo và công an phường.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (3 trường hợp: 1, 3, 5). (1) Người tham gia cấp cứu tại cộng đồng mà không phải cấp cứu viên ngoại viện không phải đáp ứng điều kiện giấy phép theo khoản 4 Điều 19; (3) người đang nuôi con dưới 24 tháng tuổi được miễn chấp hành quyết định luân phiên, trừ khi tự nguyện; (5) người hành nghề được tạm rời nơi làm việc khi bị đe dọa đến sức khỏe, tính mạng nhưng phải báo ngay người phụ trách và công an/chính quyền gần nhất. (2) không được kê thực phẩm chức năng trong đơn thuốc; (4) giường lưu tại trạm y tế tối đa 72 giờ, trừ trường hợp bất khả kháng được luật nêu.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 8; khoản 4 Điều 19, khoản 3 Điều 43, khoản 3 Điều 47, khoản 2 Điều 77 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Chức năng của pháp luật",
+    "question": "Xét các trường hợp: (1) Luật Khám bệnh, chữa bệnh quy định quyền, nghĩa vụ của người bệnh và người hành nghề; (2) Tòa án tuyên phạt bác sỹ X và buộc bồi thường cho gia đình người bệnh; (3) Sau khi báo chí đưa tin vụ xét xử, nhiều bác sỹ tự giác tuân thủ quy trình chuyên môn. Các trường hợp trên lần lượt thể hiện chức năng nào của pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Điều chỉnh – bảo vệ – giáo dục."
+      },
+      {
+        "id": "B",
+        "text": "Bảo vệ – điều chỉnh – giáo dục."
+      },
+      {
+        "id": "C",
+        "text": "Điều chỉnh – giáo dục – bảo vệ."
+      },
+      {
+        "id": "D",
+        "text": "Giáo dục – bảo vệ – điều chỉnh."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. (1) Pháp luật quy định quyền, nghĩa vụ để định hướng và điều chỉnh quan hệ xã hội là chức năng điều chỉnh; (2) Tòa án xử lý vi phạm và buộc bồi thường thể hiện chức năng bảo vệ; (3) tác động của vụ xét xử khiến người khác tự giác tuân thủ thể hiện chức năng giáo dục, phòng ngừa.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 9",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D20-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Đặc trưng của nhà nước",
+    "question": "So với Tổng hội Y học Việt Nam (tổ chức xã hội - nghề nghiệp), đặc điểm nào chỉ có ở nhà nước?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có quyền quyết định thu thuế bắt buộc để duy trì hoạt động."
+      },
+      {
+        "id": "B",
+        "text": "Ban hành quy định có tính bắt buộc đối với các thành viên."
+      },
+      {
+        "id": "C",
+        "text": "Có bộ máy lãnh đạo, quản lý với cơ cấu tổ chức chặt chẽ."
+      },
+      {
+        "id": "D",
+        "text": "Có quyền thu khoản đóng góp bắt buộc đối với thành viên."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Quyền đặt ra và thu thuế bắt buộc là đặc trưng quyền lực công của nhà nước nhằm tạo nguồn tài chính thực hiện chức năng, nhiệm vụ. Tổ chức xã hội - nghề nghiệp cũng có quy chế bắt buộc với hội viên, bộ máy quản lý và có thể thu hội phí, nhưng không có quyền lực thu thuế như nhà nước.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 10",
+    "needsReview": false
   }
 ]

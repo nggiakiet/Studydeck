@@ -66,3 +66,17 @@ h3{font-size:calc(15px * var(--font-scale,1))}
 [data-theme="dark"] .authTabs button.selected{background:#303d58;color:#c7d4ff}
 [data-theme="dark"] .authInput{background:#202a3d;border-color:#3a465e;color:#e1e6f1}
 [data-theme="dark"] .authLabel{color:#b6c0d4}
+
+
+/* Làm nổi bật kết quả sau khi kiểm tra đáp án */
+.option.right{border:2px solid #20a36b!important;background:#eaf8f1!important;color:#176b49!important;font-weight:700;box-shadow:0 0 0 2px #20a36b18}
+.option.right .optionLetter{background:#ccefdc!important;color:#176b49!important}
+.option.incorrect{border:2px solid #df4f55!important;background:#fff0f0!important;color:#a92f38!important;font-weight:700;box-shadow:0 0 0 2px #df4f5518}
+.option.incorrect .optionLetter{background:#ffd9db!important;color:#a92f38!important}
+.optionCheck{width:21px;height:21px;stroke-width:3}
+.optionCross{margin-left:auto;color:#cf3f49;width:21px;height:21px;stroke-width:3;flex-shrink:0}
+[data-theme="dark"] .option.right{background:#173c30!important;border-color:#35c18a!important;color:#b9f2d7!important}
+[data-theme="dark"] .option.right .optionLetter{background:#245c47!important;color:#c7f5df!important}
+[data-theme="dark"] .option.incorrect{background:#49272d!important;border-color:#f07880!important;color:#ffd3d5!important}
+[data-theme="dark"] .option.incorrect .optionLetter{background:#69343b!important;color:#ffe0e1!important}
+[data-theme="dark"] .optionCross{color:#ff9299}

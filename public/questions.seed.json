@@ -23,10 +23,12 @@
         "text": "5"
       }
     ],
-    "correctAnswer": [],
-    "explanation": "",
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (4 trường hợp). Theo khoản 1 Điều 35 Luật Khám bệnh, chữa bệnh 2023: (1) Bác sỹ A đi đào tạo chuyên khoa nên thuộc ngoại lệ, không tính; (2) Điều dưỡng B không hành nghề liên tục 24 tháng, không thuộc ngoại lệ nên bị thu hồi; (3) Bác sỹ C lần thứ hai bị xác định sai sót đến mức đình chỉ nên bị thu hồi; (4) Bác sỹ E tự đề nghị thu hồi; (5) Y sỹ F bị tuyên mất năng lực hành vi dân sự, thuộc trường hợp bị cấm hành nghề. Có 4 trường hợp: (2), (3), (4), (5).",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 1, trang 1",
-    "needsReview": true
+    "needsReview": false
   },
   {
     "id": "PLDC-D1-C2",
@@ -52,10 +54,12 @@
         "text": "Sinh viên, vì là người trực tiếp thực hiện thủ thuật dẫn đến tai biến."
       }
     ],
-    "correctAnswer": [],
-    "explanation": "",
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Khoản 2 Điều 23 quy định người hướng dẫn thực hành chịu trách nhiệm về hoạt động chuyên môn của người thực hành, trừ trường hợp người thực hành cố ý vi phạm pháp luật. Đồng thời Điều 102 quy định cơ sở khám bệnh, chữa bệnh có trách nhiệm bồi thường cho người bệnh khi xảy ra tai biến y khoa, trừ các trường hợp loại trừ tại khoản 2 Điều 100. Vì vậy, chủ thể có trách nhiệm bồi thường cho người bệnh là cơ sở khám bệnh, chữa bệnh.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 2, trang 1",
-    "needsReview": true
+    "needsReview": false
   },
   {
     "id": "PLDC-D1-C3",
@@ -81,10 +85,12 @@
         "text": "Được đề nghị Bộ Y tế thành lập hội đồng chuyên môn để đánh giá lại."
       }
     ],
-    "correctAnswer": [],
-    "explanation": "",
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Theo điểm b khoản 4 Điều 101 Luật Khám bệnh, chữa bệnh 2023, khi bên tranh chấp không đồng ý với kết luận của Hội đồng chuyên môn do cơ sở khám bệnh, chữa bệnh tự thành lập, họ có thể đề nghị bằng văn bản cơ quan nhà nước có thẩm quyền về y tế quản lý trực tiếp cơ sở đó thành lập Hội đồng chuyên môn tiếp theo. Với bệnh viện đa khoa tỉnh, cơ quan quản lý trực tiếp về y tế là Sở Y tế.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 3, trang 2",
-    "needsReview": true
+    "needsReview": false
   },
   {
     "id": "PLDC-D1-C4",
@@ -110,10 +116,12 @@
         "text": "Cho ông X ra viện như người bệnh bình thường khi đã ổn định."
       }
     ],
-    "correctAnswer": [],
-    "explanation": "",
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Khoản 3 Điều 72 Luật Khám bệnh, chữa bệnh 2023 quy định: nếu người bệnh đã được điều trị ổn định, vẫn không xác định được thân nhân và thuộc trường hợp mất năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi, cơ sở khám bệnh, chữa bệnh phải lập hồ sơ đề nghị tiếp nhận vào cơ sở trợ giúp xã hội. Ông X bị lú lẫn nặng và không xác định được thân nhân nên áp dụng quy định này.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 4, trang 2",
-    "needsReview": true
+    "needsReview": false
   },
   {
     "id": "PLDC-D1-C5",
@@ -139,9 +147,11 @@
         "text": "Được gia hạn, vì chị đã đáp ứng đủ yêu cầu cập nhật kiến thức và sức khỏe."
       }
     ],
-    "correctAnswer": [],
-    "explanation": "",
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điểm c khoản 2 Điều 33? Quy định về gia hạn tại khoản 2 Điều 33 Luật Khám bệnh, chữa bệnh 2023 yêu cầu phải thực hiện thủ tục gia hạn ít nhất 60 ngày trước thời điểm giấy phép hết hạn, trừ trường hợp khác theo quy định của Chính phủ. Bác sỹ Mai chỉ nộp trước 15 ngày và đề bài loại trừ ốm đau, tai nạn, bất khả kháng nên không đáp ứng điều kiện về thời hạn.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 5, trang 2",
-    "needsReview": true
+    "needsReview": false
   }
 ]

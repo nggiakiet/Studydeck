@@ -897,5 +897,315 @@
     "explanation": "Đáp án A. (1) Cảnh cáo do Chủ tịch UBND tỉnh áp dụng là trách nhiệm hành chính; (2) khiển trách do bệnh viện áp dụng với viên chức là trách nhiệm kỷ luật; (3) bồi thường cho người bệnh là trách nhiệm dân sự; (4) hoàn trả khoản tiền đơn vị đã bồi thường là trách nhiệm vật chất của viên chức.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 7 – Câu 10",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Lỗi trong vi phạm pháp luật",
+    "question": "Máy chụp X-quang báo lỗi rò tia. Kỹ thuật viên Hưng thấy cảnh báo, nhưng trước đó máy đã nhiều lần báo lỗi giả mà vẫn chụp bình thường, nên Hưng cho rằng lần này cũng vậy và tiếp tục chụp. Hậu quả là nhiều người bệnh bị chiếu xạ quá liều. Lỗi của Hưng là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vô ý do cẩu thả."
+      },
+      {
+        "id": "B",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "id": "C",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "id": "D",
+        "text": "Cố ý gián tiếp."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Vô ý vì quá tự tin là trường hợp chủ thể thấy trước hành vi có thể gây hậu quả nguy hiểm nhưng tin rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa. Hưng nhận thấy cảnh báo nhưng dựa vào những lần báo lỗi trước để tin rằng lần này vẫn an toàn.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 1",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử phạt vi phạm hành chính",
+    "question": "Phòng khám A hoạt động khi chưa có giấy phép hoạt động. Cơ quan có thẩm quyền ra quyết định: phạt cảnh cáo, phạt tiền 40 triệu đồng, đình chỉ hoạt động 12 tháng và buộc nộp lại số lợi bất hợp pháp. Quyết định này sai ở điểm nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Áp dụng đồng thời phạt tiền và buộc nộp lại số lợi bất hợp pháp."
+      },
+      {
+        "id": "B",
+        "text": "Áp dụng hình thức phạt tiền đối với cơ sở khám bệnh, chữa bệnh."
+      },
+      {
+        "id": "C",
+        "text": "Áp dụng đồng thời hai hình thức xử phạt chính cho một vi phạm."
+      },
+      {
+        "id": "D",
+        "text": "Áp dụng biện pháp đình chỉ đối với cơ sở khám bệnh, chữa bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Theo nguyên tắc xử phạt vi phạm hành chính, đối với mỗi vi phạm chỉ áp dụng một hình thức xử phạt chính; có thể kèm hình thức xử phạt bổ sung và biện pháp khắc phục hậu quả nếu luật quy định. Cảnh cáo và phạt tiền đều là hình thức xử phạt chính nên không được áp dụng đồng thời cho cùng một vi phạm. Việc buộc nộp lại khoản lợi bất hợp pháp là biện pháp khắc phục hậu quả.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 2; Luật Xử lý vi phạm hành chính, Điều 21 và Điều 28",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Văn bản quy phạm pháp luật",
+    "question": "Xét các văn bản sau: (1) Nghị định của Chính phủ quy định chi tiết một số điều của Luật Bảo hiểm y tế; (2) Thông tư của Bộ trưởng Bộ Y tế quy định chất lượng cơ bản đối với cơ sở khám bệnh, chữa bệnh không phải bệnh viện; (3) Quyết định của Bộ Y tế thành lập Hội đồng chuyên môn xem xét tai biến y khoa; (4) Quyết định của Bộ trưởng Bộ Y tế ban hành bộ tiêu chuẩn bảo đảm chất lượng đào tạo liên tục và cập nhật kiến thức y khoa liên tục cho cán bộ y tế; (5) Nghị quyết của Quốc hội về bãi nhiệm tư cách đại biểu đối với Bộ trưởng Bộ Y tế. Có bao nhiêu văn bản là văn bản quy phạm pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A (2 văn bản). Nghị định của Chính phủ và thông tư của Bộ trưởng là các hình thức văn bản quy phạm pháp luật được luật quy định. Quyết định thành lập một hội đồng cụ thể và nghị quyết bãi nhiệm một cá nhân là văn bản áp dụng cho vụ việc/đối tượng xác định, không chứa quy tắc xử sự chung. Quyết định của Bộ trưởng ban hành bộ tiêu chuẩn cũng không phải hình thức văn bản quy phạm pháp luật được liệt kê trong Luật Ban hành văn bản quy phạm pháp luật áp dụng tại thời điểm đề thi.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 3; Luật Ban hành văn bản quy phạm pháp luật",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D8-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Nghĩa vụ của người hành nghề",
+    "question": "Theo Luật Khám bệnh, chữa bệnh năm 2023, nghĩa vụ nào sau đây là nghĩa vụ của người hành nghề đối với nghề nghiệp?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hợp tác trong khám bệnh, chữa bệnh, tôn trọng danh dự của đồng nghiệp."
+      },
+      {
+        "id": "B",
+        "text": "Tham gia cấp cứu, bảo vệ sức khỏe và giáo dục sức khỏe tại cộng đồng."
+      },
+      {
+        "id": "C",
+        "text": "Chấp hành việc điều động khi có thiên tai, thảm họa, dịch bệnh truyền nhiễm."
+      },
+      {
+        "id": "D",
+        "text": "Thông báo với người có thẩm quyền về người hành nghề lừa dối người bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Điều 45 Luật Khám bệnh, chữa bệnh 2023 quy định nghĩa vụ đối với nghề nghiệp, trong đó có trách nhiệm thông báo với người có thẩm quyền về người hành nghề có hành vi lừa dối người bệnh hoặc vi phạm Luật. A thuộc nghĩa vụ đối với đồng nghiệp (Điều 46); B và C thuộc nghĩa vụ đối với xã hội (Điều 47).",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 4; Điều 45–47 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Gia hạn giấy phép hành nghề",
+    "question": "Giấy phép hành nghề của bác sỹ An hết hạn ngày 01/3/2030. Ngày 01/12/2029, bác sỹ An chuẩn bị hồ sơ gia hạn; sức khỏe bảo đảm và không thuộc trường hợp bị cấm hành nghề, nhưng tổng thời gian cập nhật kiến thức y khoa liên tục trong 05 năm chỉ đạt 105 giờ tín chỉ. Theo pháp luật về khám bệnh, chữa bệnh, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Được gia hạn, vì đã vượt mức tối thiểu 100 giờ tín chỉ theo quy định."
+      },
+      {
+        "id": "B",
+        "text": "Chưa đủ điều kiện gia hạn, vì bác sỹ chưa đạt 120 giờ tín chỉ trong thời hạn 05 năm."
+      },
+      {
+        "id": "C",
+        "text": "Được gia hạn, vì cập nhật kiến thức y khoa liên tục không phải là điều kiện gia hạn."
+      },
+      {
+        "id": "D",
+        "text": "Bị thu hồi giấy phép, vì bác sỹ An chưa đáp ứng yêu cầu cập nhật kiến thức y khoa."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Theo khoản 1 Điều 3 Thông tư 32/2023/TT-BYT, người hành nghề phải tham gia cập nhật kiến thức y khoa liên tục tối thiểu 120 giờ tín chỉ trong 05 năm liên tục. 105 giờ tín chỉ chưa đạt mức tối thiểu. Điều này làm chưa đáp ứng điều kiện gia hạn, không đồng nghĩa giấy phép tự động bị thu hồi ngay.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 5; khoản 1 Điều 3 Thông tư 32/2023/TT-BYT",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Chuyển cơ sở khám bệnh, chữa bệnh",
+    "question": "Bé K (8 tuổi) đang điều trị viêm phổi tại Bệnh viện tỉnh H. Mẹ bé đề nghị chuyển bé sang một bệnh viện tư nhân; bác sỹ trực tiếp điều trị đồng ý. Theo Luật Khám bệnh, chữa bệnh năm 2023, Bệnh viện tỉnh H xử lý như thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoàn chỉnh hồ sơ bệnh án, giới thiệu bé đến cơ sở mới, yêu cầu văn bản cam kết."
+      },
+      {
+        "id": "B",
+        "text": "Chuyển khi Giám đốc đồng ý, bệnh viện tỉnh H chịu trách nhiệm về việc chuyển."
+      },
+      {
+        "id": "C",
+        "text": "Chuyển theo yêu cầu, vì người đại diện có quyền lựa chọn cơ sở khám bệnh."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ chuyển khi bệnh đã vượt quá khả năng chuyên môn của Bệnh viện tỉnh H."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điểm b khoản 10 Điều 60 Luật Khám bệnh, chữa bệnh 2023 cho phép cơ sở giới thiệu, chuyển người bệnh đến cơ sở khác theo yêu cầu của người bệnh hoặc người đại diện khi có sự đồng ý của người hành nghề trực tiếp điều trị hoặc người trực lâm sàng. Khi chuyển theo yêu cầu, người đại diện phải cam kết tự chịu trách nhiệm bằng văn bản; cơ sở chuyển đi hoàn chỉnh hồ sơ bệnh án và giới thiệu đến cơ sở mới.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 6; khoản 10 Điều 60 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền của người bệnh",
+    "question": "Điều dưỡng H (phạm vi hành nghề điều dưỡng) tự giới thiệu mình là “bác sỹ thẩm mỹ” và trực tiếp tiêm filler nâng mũi cho chị K tại phòng khám. Theo Luật Khám bệnh, chữa bệnh năm 2023, hành vi của điều dưỡng H không xâm phạm quyền nào của chị K?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyền được khám bệnh, chữa bệnh bằng phương pháp an toàn, phù hợp."
+      },
+      {
+        "id": "B",
+        "text": "Quyền được lựa chọn phương pháp sau khi được tư vấn, giải thích đầy đủ."
+      },
+      {
+        "id": "C",
+        "text": "Quyền được cung cấp, giải thích chi tiết các khoản chi trả khi có yêu cầu."
+      },
+      {
+        "id": "D",
+        "text": "Quyền được thông tin, giải thích về phương pháp, dịch vụ khám, chữa bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Hành vi giả danh bác sỹ và thực hiện kỹ thuật ngoài phạm vi hành nghề xâm phạm các quyền liên quan đến an toàn, lựa chọn và được cung cấp thông tin của người bệnh. Tình huống không nêu việc từ chối cung cấp hoặc giải thích chi phí, nên không có dữ kiện cho thấy quyền được giải thích chi tiết các khoản chi trả khi có yêu cầu bị xâm phạm.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 7; Điều 9, 11, 12 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Sai sót chuyên môn kỹ thuật",
+    "question": "Xét các trường hợp: (1) Bác sỹ chỉ định đúng, nhưng điều dưỡng không đối chiếu y lệnh nên tiêm nhầm thuốc; (2) Bác sỹ trực rời khoa đi ăn tối 2 giờ, tắt điện thoại, người bệnh diễn biến xấu không được xử trí kịp thời; (3) Bác sỹ không khai thác tiền sử dị ứng theo quy định trước khi tiêm kháng sinh, người bệnh bị sốc phản vệ; (4) Điều dưỡng không theo dõi dấu hiệu sinh tồn theo y lệnh chăm sóc cấp I nên không phát hiện người bệnh tụt huyết áp. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu trường hợp có sai sót chuyên môn kỹ thuật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D (4 trường hợp). Cả bốn tình huống đều mô tả việc không thực hiện hoặc thực hiện không đúng trách nhiệm chuyên môn: đối chiếu y lệnh, trực và theo dõi người bệnh, khai thác tiền sử dị ứng, theo dõi dấu hiệu sinh tồn. Đây không chỉ là tai biến xảy ra ngoài ý muốn mà có dữ kiện về việc không tuân thủ quy trình/trách nhiệm chuyên môn.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 8",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D8-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Người chịu trách nhiệm chuyên môn của cơ sở",
+    "question": "Ông T (bác sỹ đã nghỉ hưu, giấy phép hành nghề còn hạn, đã hành nghề nội khoa 30 năm) góp vốn với bà N (cử nhân quản trị kinh doanh, không có chuyên môn y) thành lập phòng khám nội khoa. Bà N làm Giám đốc, phụ trách hành chính, tài chính; ông T làm việc toàn thời gian và đăng ký là người chịu trách nhiệm chuyên môn của phòng khám. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không hợp lệ, vì người đứng đầu phòng khám phải có giấy phép hành nghề."
+      },
+      {
+        "id": "B",
+        "text": "Không hợp lệ, vì người đứng đầu phải đồng thời chịu trách nhiệm chuyên môn."
+      },
+      {
+        "id": "C",
+        "text": "Hợp lệ, vì người đứng đầu có thể không là người chịu trách nhiệm chuyên môn."
+      },
+      {
+        "id": "D",
+        "text": "Không hợp lệ, vì người nghỉ hưu không được chịu trách nhiệm chuyên môn."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Pháp luật phân biệt người đứng đầu cơ sở với người chịu trách nhiệm chuyên môn. Người đứng đầu có thể phụ trách quản trị, hành chính, tài chính; người chịu trách nhiệm chuyên môn phải đáp ứng điều kiện chuyên môn, giấy phép và thời gian làm việc theo quy định. Việc ông T đã nghỉ hưu không tự động làm mất quyền đảm nhiệm nếu giấy phép còn hiệu lực và đáp ứng các điều kiện liên quan.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 9",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D8-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Bắt buộc chữa bệnh",
+    "question": "Bà I đang điều trị tại Bệnh viện K thì được chẩn đoán xác định mắc bệnh truyền nhiễm nhóm A; bà từ chối điều trị và đòi về nhà. Theo Nghị định 96/2023/NĐ-CP, ai có thẩm quyền ban hành quyết định bắt buộc chữa bệnh đối với bà I?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ tịch UBND cấp xã nơi bà I cư trú."
+      },
+      {
+        "id": "B",
+        "text": "Người đứng đầu Bệnh viện K hoặc người được ủy quyền."
+      },
+      {
+        "id": "C",
+        "text": "Bác sỹ trực tiếp điều trị cho bà I."
+      },
+      {
+        "id": "D",
+        "text": "Giám đốc Sở Y tế nơi Bệnh viện K đặt trụ sở."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Khoản 3 Điều 92 Nghị định 96/2023/NĐ-CP quy định nếu người bệnh đang khám, chữa bệnh tại cơ sở khám bệnh, chữa bệnh và được chẩn đoán mắc bệnh truyền nhiễm nhóm A, người đứng đầu cơ sở hoặc người được ủy quyền ban hành quyết định bắt buộc chữa bệnh và tổ chức điều trị. Đây không phải trường hợp người bệnh đang cách ly tại nhà.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 10; khoản 3 Điều 92 Nghị định 96/2023/NĐ-CP",
+    "needsReview": false
   }
 ]

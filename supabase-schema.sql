@@ -34,3 +34,47 @@ drop policy if exists "Users can delete their own question state" on public.user
 create policy "Users can delete their own question state"
   on public.user_question_state for delete
   using (auth.uid() = user_id);
+
+
+-- Username-only account layer.
+-- Supabase Auth manages password hashing and sessions. The app maps each
+-- username to a private synthetic address; users never enter a real email.
+create table if not exists public.studydeck_profiles (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  username text not null,
+  created_at timestamptz not null default now()
+);
+
+create unique index if not exists studydeck_profiles_username_lower_uidx
+  on public.studydeck_profiles (lower(username));
+
+alter table public.studydeck_profiles enable row level security;
+
+drop policy if exists "Users can read their own StudyDeck profile" on public.studydeck_profiles;
+create policy "Users can read their own StudyDeck profile"
+  on public.studydeck_profiles for select
+  using (auth.uid() = user_id);
+
+create or replace function public.studydeck_create_profile()
+returns trigger
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  requested_username text;
+begin
+  requested_username := lower(coalesce(new.raw_user_meta_data->>'username', ''));
+  if requested_username !~ '^[a-z0-9_]{3,20}$' then
+    raise exception 'Tên đăng nhập không hợp lệ';
+  end if;
+  insert into public.studydeck_profiles(user_id, username)
+  values (new.id, requested_username);
+  return new;
+end;
+$$;
+
+drop trigger if exists on_studydeck_auth_user_created on auth.users;
+create trigger on_studydeck_auth_user_created
+  after insert on auth.users
+  for each row execute procedure public.studydeck_create_profile();

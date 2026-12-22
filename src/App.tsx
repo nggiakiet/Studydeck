@@ -10,11 +10,11 @@ const seedUrl='/questions.seed.json';
 const shuffle=<T,>(a:T[])=>[...a].sort(()=>Math.random()-.5);
 const progressKey=(uid?:string)=>`${KEY}:${uid||'guest'}`;
 const bookmarkKey=(uid?:string)=>`${BOOK}:${uid||'guest'}`;
-const readLocal=(key:string):Record<string,Status>=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catch{return {}}};
+const readLocal=(key:string):Record<string,Status>=>{try{const legacy=key===progressKey()?localStorage.getItem(KEY):null;return JSON.parse(localStorage.getItem(key)||legacy||'{}')}catch{return {}}};
 const App=()=> {
  const [questions,setQuestions]=useState<Question[]>([]);
  const [progress,setProgress]=useState<Record<string,Status>>(()=>readLocal(progressKey()));
- const [bookmarks,setBookmarks]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem(bookmarkKey())||'[]')}catch{return []}});
+ const [bookmarks,setBookmarks]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem(bookmarkKey())||localStorage.getItem(BOOK)||'[]')}catch{return []}});
  const [view,setView]=useState<'home'|'exams'|'quiz'|'review'|'manage'>('home');
  const [mode,setMode]=useState('all');
  const [selectedSubject,setSelectedSubject]=useState('');

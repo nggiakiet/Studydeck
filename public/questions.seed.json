@@ -1207,5 +1207,315 @@
     "explanation": "Đáp án B. Khoản 3 Điều 92 Nghị định 96/2023/NĐ-CP quy định nếu người bệnh đang khám, chữa bệnh tại cơ sở khám bệnh, chữa bệnh và được chẩn đoán mắc bệnh truyền nhiễm nhóm A, người đứng đầu cơ sở hoặc người được ủy quyền ban hành quyết định bắt buộc chữa bệnh và tổ chức điều trị. Đây không phải trường hợp người bệnh đang cách ly tại nhà.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 8 – Câu 10; khoản 3 Điều 92 Nghị định 96/2023/NĐ-CP",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các loại hình phạt",
+    "question": "Bác sỹ X bị Tòa án tuyên phạt 3 năm tù về tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp và cấm hành nghề khám bệnh, chữa bệnh trong hai năm. “Cấm hành nghề” trong trường hợp này là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hình thức kỷ luật."
+      },
+      {
+        "id": "B",
+        "text": "Biện pháp khắc phục hậu quả."
+      },
+      {
+        "id": "C",
+        "text": "Hình phạt bổ sung."
+      },
+      {
+        "id": "D",
+        "text": "Hình phạt chính."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định là hình phạt bổ sung theo Bộ luật Hình sự. Hình phạt chính trong tình huống là phạt tù 3 năm; cấm hành nghề được áp dụng kèm theo.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 1; Bộ luật Hình sự 2015, Điều 32 và Điều 41",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hội đồng chuyên môn",
+    "question": "Người bệnh tử vong sau phẫu thuật tại Trung tâm Y tế khu vực M (trực thuộc Sở Y tế tỉnh). Hội đồng chuyên môn do Trung tâm thành lập kết luận không có sai sót chuyên môn kỹ thuật. Gia đình người bệnh không đồng ý và có văn bản đề nghị xem xét lại. Theo Luật Khám bệnh, chữa bệnh năm 2023, chủ thể nào có thẩm quyền thành lập Hội đồng chuyên môn tiếp theo?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trung tâm Y tế khu vực M, với các thành viên khác."
+      },
+      {
+        "id": "B",
+        "text": "Bộ Y tế, vì kết luận của Bộ Y tế là kết luận cuối cùng."
+      },
+      {
+        "id": "C",
+        "text": "Chủ tịch UBND tỉnh, vì Trung tâm là đơn vị thuộc tỉnh."
+      },
+      {
+        "id": "D",
+        "text": "Sở Y tế tỉnh, là cơ quan quản lý trực tiếp của Trung tâm."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Theo điểm b khoản 4 Điều 101 Luật Khám bệnh, chữa bệnh 2023, khi bên tranh chấp không đồng ý với kết luận của Hội đồng chuyên môn do cơ sở tự thành lập, họ có thể đề nghị bằng văn bản cơ quan nhà nước có thẩm quyền về y tế quản lý trực tiếp cơ sở thành lập Hội đồng chuyên môn tiếp theo. Trung tâm Y tế khu vực trực thuộc Sở Y tế nên cơ quan quản lý trực tiếp là Sở Y tế.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 2; điểm b khoản 4 Điều 101 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các hình thức thực hiện pháp luật",
+    "question": "Điều dưỡng Hằng chủ động đăng ký tham gia một số hội thảo y khoa để tích lũy đủ 120 giờ tín chỉ cập nhật kiến thức y khoa liên tục trong thời hạn giấy phép hành nghề. Hành vi của điều dưỡng Hằng là hình thức thực hiện pháp luật nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Áp dụng pháp luật."
+      },
+      {
+        "id": "B",
+        "text": "Sử dụng pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Tuân thủ pháp luật."
+      },
+      {
+        "id": "D",
+        "text": "Thi hành pháp luật."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Thi hành pháp luật là hình thức chủ thể chủ động thực hiện nghĩa vụ pháp lý phải làm. Người hành nghề có nghĩa vụ cập nhật kiến thức y khoa liên tục; việc tham gia hội thảo để hoàn thành số giờ tín chỉ là thực hiện nghĩa vụ đó, không chỉ là sử dụng một quyền tùy nghi.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 3; Điều 22 Luật Khám bệnh, chữa bệnh 2023 và Điều 3 Thông tư 32/2023/TT-BYT",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Đăng ký hành nghề",
+    "question": "Xét các trường hợp: (1) Anh Bảo, cấp cứu viên ngoại viện của Trung tâm cấp cứu 115, làm việc tại điểm trực cấp cứu ngoại viện; (2) Bác sỹ Hà trên đường đi làm dừng lại cấp cứu một người bị đột quỵ bên đường; (3) Bác sỹ Lâm sang Trung tâm Y tế khu vực M chuyển giao kỹ thuật mổ nội soi 01 tuần; (4) Bác sỹ Sơn đã đăng ký hành nghề tại Bệnh viện A, khám thêm tại phòng khám tư vào sáng Chủ nhật hằng tuần; (5) Điều dưỡng Mai tham gia đoàn khám bệnh nhân đạo theo đợt 03 ngày ở vùng cao. Theo pháp luật khám bệnh, chữa bệnh, có bao nhiêu trường hợp phải đăng ký hành nghề?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B (2 trường hợp). (1) Cấp cứu viên ngoại viện không thuộc ngoại lệ không phải đăng ký hành nghề; (4) bác sỹ hành nghề thường xuyên tại phòng khám thứ hai phải đăng ký và không được trùng thời gian. (2) cấp cứu ngoài cơ sở, (3) hỗ trợ/chuyển giao kỹ thuật ngắn hạn và (5) khám nhân đạo theo đợt là các trường hợp được miễn đăng ký theo khoản 3 Điều 36.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 4; khoản 3 Điều 36 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử lý trường hợp tử vong",
+    "question": "Ông X (không có giấy tờ tùy thân, không liên hệ được thân nhân) tử vong tại Bệnh viện K. Bệnh viện đã: (1) cấp giấy báo tử; (2) tiến hành kiểm thảo tử vong; (3) lấy và lưu trữ mẫu thi thể để phục vụ xác định nhân thân; (4) thông báo UBND cấp xã nơi bệnh viện đặt trụ sở sau 36 giờ kể từ khi ông X tử vong; (5) tổ chức mai táng cho ông X sau 48 giờ. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu việc bệnh viện làm đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A (2 việc). (1) Cấp giấy báo tử và (2) kiểm thảo tử vong là trách nhiệm của cơ sở khi người bệnh tử vong tại cơ sở. (3) Việc lấy, lưu mẫu thi thể được quy định cho trường hợp người được đưa đến cơ sở nhưng đã tử vong trước khi đến, không phải tình huống tử vong trong bệnh viện nêu ở đây. (4) Bệnh viện phải thông báo UBND cấp xã trong vòng 24 giờ kể từ khi người bệnh tử vong, nên 36 giờ là trễ. (5) UBND cấp xã, không phải bệnh viện, có trách nhiệm tiếp nhận thi thể và tổ chức mai táng trong thời hạn 48 giờ kể từ khi nhận thông báo.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 5; khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Bảo mật thông tin người bệnh",
+    "question": "Chị Lan đã ký văn bản đồng ý cho Bệnh viện K sử dụng video ca mổ cắt khối u vú của mình để giảng dạy nội bộ. Bác sỹ Tùng, người mổ cho chị, đăng đoạn video này (đã che mặt) lên mạng xã hội, kèm phân tích chuyên môn để đồng nghiệp tham khảo. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không vi phạm, vì người hành nghề được khai thác hồ sơ để làm chuyên môn."
+      },
+      {
+        "id": "B",
+        "text": "Không vi phạm, vì chị Lan đã ký văn bản đồng ý sử dụng video ca mổ."
+      },
+      {
+        "id": "C",
+        "text": "Vi phạm, vì người hành nghề không được ghi hình ca mổ trong mọi trường hợp."
+      },
+      {
+        "id": "D",
+        "text": "Vi phạm, vì sử dụng thông tin vượt quá phạm vi chị Lan đã đồng ý."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Sự đồng ý của người bệnh có giới hạn theo mục đích đã nêu: sử dụng trong giảng dạy nội bộ. Đăng tải lên mạng xã hội là mục đích và phạm vi phổ biến khác, không được suy diễn là đã được đồng ý. Việc che mặt không tự động loại bỏ nghĩa vụ bảo mật thông tin và quyền riêng tư của người bệnh.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 6; Điều 10 và Điều 69 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Giấy phép hoạt động cơ sở khám bệnh, chữa bệnh",
+    "question": "Phòng khám đa khoa X (đã có giấy phép hoạt động) chuyển toàn bộ hoạt động sang một địa điểm mới. Theo Luật Khám bệnh, chữa bệnh năm 2023, phòng khám X phải làm gì?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đề nghị cấp mới giấy phép hoạt động."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ cần thông báo cho Sở Y tế."
+      },
+      {
+        "id": "C",
+        "text": "Đề nghị điều chỉnh giấy phép hoạt động."
+      },
+      {
+        "id": "D",
+        "text": "Đề nghị cấp lại giấy phép hoạt động."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điểm c khoản 1 Điều 52 Luật Khám bệnh, chữa bệnh 2023 quy định cơ sở đã được cấp giấy phép nhưng thay đổi địa điểm thì thuộc trường hợp cấp mới giấy phép hoạt động. Địa chỉ là một nội dung cơ bản của giấy phép; chuyển toàn bộ sang địa điểm mới không chỉ là thông báo hoặc cấp lại.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 7; điểm c khoản 1 Điều 52 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các trường hợp bị cấm hành nghề",
+    "question": "Bác sỹ Long có giấy phép hành nghề còn hạn, đăng ký hành nghề tại Bệnh viện X. Bác sỹ đang bị khởi tố, điều tra (được tại ngoại) về tội vi phạm quy định về giao thông đường bộ do lái xe gây tai nạn. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng về việc hành nghề của bác sỹ Long?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bị đình chỉ hành nghề cho đến khi có bản án hoặc quyết định đình chỉ vụ án có hiệu lực."
+      },
+      {
+        "id": "B",
+        "text": "Bị cấm hành nghề, vì đang bị truy cứu trách nhiệm hình sự trong thời gian điều tra."
+      },
+      {
+        "id": "C",
+        "text": "Vẫn được hành nghề, vì hành vi bị truy cứu không liên quan chuyên môn kỹ thuật."
+      },
+      {
+        "id": "D",
+        "text": "Được hành nghề, nhưng phải có người hành nghề khác giám sát cho đến khi có bản án."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Khoản 1 Điều 20 Luật Khám bệnh, chữa bệnh 2023 chỉ cấm hành nghề đối với người đang bị truy cứu trách nhiệm hình sự về hành vi vi phạm pháp luật có liên quan đến chuyên môn kỹ thuật. Tội vi phạm quy định về giao thông đường bộ trong tình huống không liên quan đến chuyên môn khám bệnh, chữa bệnh; dữ kiện cũng không nêu bác sỹ đang chấp hành án tù hoặc bị cấm hành nghề.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 8; khoản 1 Điều 20 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Sự kiện pháp lý",
+    "question": "Xét các sự kiện: (1) Người bệnh tử vong do bệnh lý nặng, làm chấm dứt quan hệ khám bệnh, chữa bệnh; (2) Bệnh viện ký hợp đồng mua thuốc với công ty dược; (3) Bão lớn làm sập kho thuốc của trạm y tế xã; (4) Bác sỹ nộp đơn xin nghỉ việc tại bệnh viện; (5) Con của người bệnh đủ 18 tuổi, trở thành người thành niên; (6) Điều dưỡng không báo cáo sự cố y khoa theo quy định. Có bao nhiêu sự kiện là sự biến pháp lý?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B (3 sự biến pháp lý). (1) Cái chết do bệnh lý, (3) bão lớn và (5) việc đạt độ tuổi thành niên là các sự kiện xảy ra không phụ thuộc ý chí con người nhưng làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật. (2) ký hợp đồng và (4) nộp đơn nghỉ việc là hành vi có ý chí; (6) không báo cáo là hành vi không thực hiện nghĩa vụ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 9",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D9-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Nghĩa vụ đối với xã hội",
+    "question": "Bác sỹ Duy (viên chức Bệnh viện tỉnh, đang nuôi con 30 tháng tuổi) nhận quyết định luân phiên có thời hạn 12 tháng về Trung tâm y tế khu vực. Duy từ chối vì đang nuôi con nhỏ và chỉ đăng ký hành nghề tại bệnh viện tỉnh. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duy vi phạm nghĩa vụ đối với xã hội của người hành nghề khám, chữa bệnh."
+      },
+      {
+        "id": "B",
+        "text": "Duy được từ chối, vì người đang nuôi con nhỏ được miễn chấp hành luân phiên."
+      },
+      {
+        "id": "C",
+        "text": "Duy vi phạm nghĩa vụ đối với nghề nghiệp của người hành nghề khám, chữa bệnh."
+      },
+      {
+        "id": "D",
+        "text": "Duy được từ chối, vì chưa đăng ký hành nghề tại Trung tâm y tế khu vực."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Khoản 3 Điều 47 Luật Khám bệnh, chữa bệnh 2023 quy định nghĩa vụ chấp hành quyết định luân phiên có thời hạn. Ngoại lệ áp dụng với người đang mang thai hoặc nuôi con dưới 24 tháng tuổi, trừ trường hợp tự nguyện. Con của bác sỹ Duy đã 30 tháng tuổi nên không thuộc ngoại lệ nêu trên; việc chưa đăng ký tại nơi đến không tự nó loại trừ nghĩa vụ chấp hành quyết định luân phiên.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 9 – Câu 10; khoản 3 Điều 47 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
   }
 ]

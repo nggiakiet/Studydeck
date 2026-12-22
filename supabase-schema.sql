@@ -108,3 +108,10 @@ create policy "Users can update their own exam progress"
   on public.user_exam_progress for update
   using (auth.uid() = user_id)
   with check (auth.uid() = user_id);
+
+-- The Data API requires SQL privileges in addition to RLS policies.
+-- These grants allow signed-in users to access their own rows; RLS above
+-- continues to enforce user_id = auth.uid().
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on table public.user_question_state to authenticated;
+grant select, insert, update, delete on table public.user_exam_progress to authenticated;

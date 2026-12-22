@@ -8,11 +8,13 @@ type Status = {question_id:string;selected:string[];status:'unanswered'|'correct
 const KEY='studydeck-progress-v1', BOOK='studydeck-bookmarks-v1';
 const seedUrl='/questions.seed.json';
 const shuffle=<T,>(a:T[])=>[...a].sort(()=>Math.random()-.5);
-const readLocal=():Record<string,Status>=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return {}}};
+const progressKey=(uid?:string)=>`${KEY}:${uid||'guest'}`;
+const bookmarkKey=(uid?:string)=>`${BOOK}:${uid||'guest'}`;
+const readLocal=(key:string):Record<string,Status>=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catch{return {}}};
 const App=()=> {
  const [questions,setQuestions]=useState<Question[]>([]);
- const [progress,setProgress]=useState<Record<string,Status>>(readLocal);
- const [bookmarks,setBookmarks]=useState<string[]>(()=>JSON.parse(localStorage.getItem(BOOK)||'[]'));
+ const [progress,setProgress]=useState<Record<string,Status>>(()=>readLocal(progressKey()));
+ const [bookmarks,setBookmarks]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem(bookmarkKey())||'[]')}catch{return []}});
  const [view,setView]=useState<'home'|'exams'|'quiz'|'review'|'manage'>('home');
  const [mode,setMode]=useState('all');
  const [selectedSubject,setSelectedSubject]=useState('');
@@ -29,16 +31,17 @@ const App=()=> {
  const [email,setEmail]=useState('');
  const [user,setUser]=useState<any>(null);
  const [loading,setLoading]=useState(true);
+ const [showLogin,setShowLogin]=useState(false);
  const [theme,setTheme]=useState<'light'|'dark'>(()=>(localStorage.getItem('studydeck-theme') as 'light'|'dark')||'light');
  const [fontScale,setFontScale]=useState<number>(()=>Number(localStorage.getItem('studydeck-font-scale')||1));
 
  useEffect(()=>{fetch(seedUrl).then(r=>r.json()).then(setQuestions).finally(()=>setLoading(false));},[]);
- useEffect(()=>{localStorage.setItem(KEY,JSON.stringify(progress));},[progress]);
- useEffect(()=>{localStorage.setItem(BOOK,JSON.stringify(bookmarks));},[bookmarks]);
+ useEffect(()=>{localStorage.setItem(progressKey(user?.id),JSON.stringify(progress));},[progress,user?.id]);
+ useEffect(()=>{localStorage.setItem(bookmarkKey(user?.id),JSON.stringify(bookmarks));},[bookmarks,user?.id]);
  useEffect(()=>{document.documentElement.dataset.theme=theme;localStorage.setItem('studydeck-theme',theme);},[theme]);
  useEffect(()=>{document.documentElement.style.setProperty('--font-scale',String(fontScale));localStorage.setItem('studydeck-font-scale',String(fontScale));},[fontScale]);
  useEffect(()=>{if(!supabase)return; supabase.auth.getSession().then(({data})=>setUser(data.session?.user||null)); const {data}=supabase.auth.onAuthStateChange((_e,s)=>setUser(s?.user||null));return()=>data.subscription.unsubscribe();},[]);
- useEffect(()=>{if(!supabase||!user)return; (async()=>{const {data}=await supabase.from('question_progress').select('*').eq('user_id',user.id); if(data?.length){setProgress(old=>({...old,...Object.fromEntries(data.map((x:any)=>[x.question_id,{question_id:x.question_id,selected:x.selected||[],status:x.status,updated_at:x.updated_at}]))}));}})();},[user]);
+ useEffect(()=>{setProgress(readLocal(progressKey(user?.id)));try{setBookmarks(JSON.parse(localStorage.getItem(bookmarkKey(user?.id))||'[]'))}catch{setBookmarks([])}if(!supabase||!user)return;(async()=>{const {data,error}=await supabase.from('user_question_state').select('*').eq('user_id',user.id);if(error){setNotice('Cần chạy supabase-schema.sql để bật lưu tiến độ theo tài khoản.');return;}if(data){setProgress(old=>({...old,...Object.fromEntries(data.filter((x:any)=>x.status&&x.status!=='unanswered').map((x:any)=>[x.question_id,{question_id:x.question_id,selected:x.selected||[],status:x.status,updated_at:x.updated_at}]))}));setBookmarks(data.filter((x:any)=>x.bookmarked).map((x:any)=>x.question_id));}})();},[user]);
  const answered=Object.values(progress).filter(x=>x.status==='correct'||x.status==='wrong').length;
  const correct=Object.values(progress).filter(x=>x.status==='correct').length;
  const wrong=Object.values(progress).filter(x=>x.status==='wrong').length;
@@ -48,7 +51,7 @@ const App=()=> {
  const examCount=(exam:string)=>questions.filter(q=>q.subject===selectedSubject&&(q.examType||'Giữa kỳ')===exam).length;
  const visibleOptions=useMemo(()=>current?(shuffleOptions?shuffle(current.options):current.options):[],[current?.id,shuffleOptions]);
  const filtered=useMemo(()=>questions.filter(q=>(filter==='all'||(filter==='wrong'&&progress[q.id]?.status==='wrong')||(filter==='unanswered'&&!progress[q.id])||(filter==='bookmarked'&&bookmarks.includes(q.id)))&&(`${q.question} ${q.topic} ${q.subject}`).toLowerCase().includes(query.toLowerCase())),[questions,filter,query,progress,bookmarks]);
- const persist=async(qid:string,entry:Status)=>{setProgress(p=>({...p,[qid]:entry})); if(supabase&&user){await supabase.from('question_progress').upsert({user_id:user.id,question_id:qid,selected:entry.selected,status:entry.status,updated_at:entry.updated_at},{onConflict:'user_id,question_id'});}};
+ const persist=async(qid:string,entry:Status)=>{setProgress(p=>({...p,[qid]:entry}));if(supabase&&user){const {error}=await supabase.from('user_question_state').upsert({user_id:user.id,question_id:qid,selected:entry.selected,status:entry.status,bookmarked:bookmarks.includes(qid),updated_at:entry.updated_at},{onConflict:'user_id,question_id'});if(error)setNotice('Không thể đồng bộ tiến độ. Kiểm tra cấu hình Supabase.');}};
  const start=(m:string,subject?:string,exam?:string)=>{setMode(m);let qs=questions.filter(q=>(!subject||q.subject===subject)&&(!exam||(q.examType||'Giữa kỳ')===exam)&&(m==='all'||(m==='wrong'&&progress[q.id]?.status==='wrong')||(m==='unanswered'&&!progress[q.id])||(m==='bookmarked'&&bookmarks.includes(q.id))));setOrder(shuffle(qs.map(q=>q.id)));setIdx(0);setSelected([]);setChecked(false);setView('quiz');};
  const gradeAnswer=(answer:string[])=>{if(!current||!answer.length)return;const ok=[...answer].sort().join(',')===[...current.correctAnswer].sort().join(',');setChecked(true);persist(current.id,{question_id:current.id,selected:answer,status:ok?'correct':'wrong',updated_at:new Date().toISOString()});};
  const choose=(id:string)=>{if(checked)return;const answer=current?.type==='multiple'?(selected.includes(id)?selected.filter(x=>x!==id):[...selected,id]):[id];setSelected(answer);if(autoCheck&&current?.type==='single')gradeAnswer(answer);};
@@ -56,9 +59,9 @@ const App=()=> {
  const next=(skip=false)=>{if(current&&!checked&&selected.length===0&&skip)persist(current.id,{question_id:current.id,selected:[],status:'skipped',updated_at:new Date().toISOString()});setIdx(i=>Math.min(i+1,order.length-1));setSelected([]);setChecked(false);};
  const prev=()=>{setIdx(i=>Math.max(0,i-1));setSelected([]);setChecked(false);};
  useEffect(()=>{if(!autoAdvance||!checked||!current)return;const ok=[...selected].sort().join(',')===[...current.correctAnswer].sort().join(',');if(!ok)return;const timer=window.setTimeout(()=>{if(idx===order.length-1)setView('home');else next(false);},2000);return()=>window.clearTimeout(timer);},[autoAdvance,checked,current?.id,selected,idx,order.length]);
- const toggleBookmark=(id:string)=>setBookmarks(b=>b.includes(id)?b.filter(x=>x!==id):[...b,id]);
+ const toggleBookmark=(id:string)=>{const next=bookmarks.includes(id)?bookmarks.filter(x=>x!==id):[...bookmarks,id];setBookmarks(next);if(supabase&&user){const entry=progress[id]||{question_id:id,selected:[],status:'unanswered' as const,updated_at:new Date().toISOString()};supabase.from('user_question_state').upsert({user_id:user.id,question_id:id,selected:entry.selected,status:entry.status,bookmarked:next.includes(id),updated_at:new Date().toISOString()},{onConflict:'user_id,question_id'}).then(({error})=>{if(error)setNotice('Không thể đồng bộ dấu trang trên Supabase.');});}};
  const importJson=async(file:File)=>{try{const parsed=JSON.parse(await file.text());if(!Array.isArray(parsed))throw new Error('JSON phải là một mảng câu hỏi');const valid=parsed.filter(q=>q.id&&q.question&&Array.isArray(q.options));if(!valid.length)throw new Error('Không tìm thấy câu hỏi hợp lệ');setQuestions(old=>[...old,...valid.filter(q=>!old.some(x=>x.id===q.id))]);setNotice(`Đã nhập ${valid.length} câu hợp lệ (bỏ qua ID trùng).`);}catch(e:any){setNotice(e.message||'Không đọc được tệp JSON.');}};
- const signIn=async()=>{if(!supabase){setNotice('Chưa cấu hình Supabase.');return;}const {error}=await supabase.auth.signInWithOtp({email});setNotice(error?.message||'Đã gửi liên kết đăng nhập đến email.');};
+ const signIn=async()=>{if(!supabase){setNotice('Chưa cấu hình Supabase.');return;}if(!email.trim()){setNotice('Vui lòng nhập email.');return;}const {error}=await supabase.auth.signInWithOtp({email:email.trim(),options:{emailRedirectTo:window.location.origin}});setNotice(error?.message||'Đã gửi liên kết đăng nhập. Hãy mở email để xác nhận.');if(!error)setShowLogin(false);};
  const signOut=async()=>{await supabase?.auth.signOut();setUser(null);};
  const title='StudyDeck';
  if(loading)return <div className="loading">Đang tải bộ câu hỏi…</div>;
@@ -67,7 +70,8 @@ const App=()=> {
    <nav><button className={view==='home'?'active':''} onClick={()=>setView('home')}><Home/> Tổng quan</button><button className={view==='quiz'?'active':''} onClick={()=>start('all')}><ListChecks/> Làm bài</button><button className={view==='review'?'active':''} onClick={()=>setView('review')}><RotateCcw/> Ôn câu sai</button><button className={view==='manage'?'active':''} onClick={()=>setView('manage')}><FileUp/> Ngân hàng câu hỏi</button></nav>
    <div className="sideFoot"><div className="cloudState">{cloudEnabled?<Cloud size={16}/>:<CloudOff size={16}/>} {cloudEnabled?'Cloud sẵn sàng':'Chế độ local'}</div><small>{user?user.email:'Tiến độ lưu trên thiết bị này'}</small>{user&&<button className="linkBtn" onClick={signOut}>Đăng xuất</button>}</div>
   </aside>
-  <main className="main"><header><div><span className="eyebrow">KHÔNG GIAN HỌC TẬP</span><h1>{view==='home'?'Tổng quan học tập':view==='exams'?'Chọn học phần':view==='quiz'?'Đang ôn tập':view==='review'?'Ôn tập lại':'Ngân hàng câu hỏi'}</h1></div><div className="headerRight"><button className="toolBtn" title="Chuyển giao diện sáng/tối" onClick={()=>setTheme(t=>t==='light'?'dark':'light')}>{theme==='light'?'☾ Tối':'☀ Sáng'}</button><button className="toolBtn" title="Điều chỉnh cỡ chữ" onClick={()=>setFontScale(s=>s>=1.3?0.9:Math.round((s+0.1)*100)/100)}>A+</button><span className="pill"><span className="dot"/> {cloudEnabled?(user?'Đã đồng bộ':'Cloud chưa đăng nhập'):'Lưu cục bộ'}</span><div className="avatar">S</div></div></header>
+  <main className="main"><header><div><span className="eyebrow">KHÔNG GIAN HỌC TẬP</span><h1>{view==='home'?'Tổng quan học tập':view==='exams'?'Chọn học phần':view==='quiz'?'Đang ôn tập':view==='review'?'Ôn tập lại':'Ngân hàng câu hỏi'}</h1></div><div className="headerRight"><button className="toolBtn" title="Chuyển giao diện sáng/tối" onClick={()=>setTheme(t=>t==='light'?'dark':'light')}>{theme==='light'?'☾ Tối':'☀ Sáng'}</button><button className="toolBtn" title="Điều chỉnh cỡ chữ" onClick={()=>setFontScale(s=>s>=1.3?0.9:Math.round((s+0.1)*100)/100)}>A+</button><span className="pill"><span className="dot"/> {cloudEnabled?(user?'Đã đồng bộ':'Cloud chưa đăng nhập'):'Lưu cục bộ'}</span><button className="toolBtn" onClick={()=>setShowLogin(v=>!v)}>{user?'Tài khoản':'Đăng nhập'}</button><div className="avatar">{user?(user.email?.[0]?.toUpperCase()||'U'):'S'}</div></div></header>
+  {showLogin&&<div className="loginPanel">{user?<><b>Tài khoản đang đăng nhập</b><span>{user.email}</span><button className="outline" onClick={signOut}>Đăng xuất</button></>:<><b>Đăng nhập bằng email</b><p>Nhập email, sau đó mở liên kết xác nhận được gửi đến hộp thư.</p><div className="loginRow"><input type="email" placeholder="you@example.com" value={email} onChange={e=>setEmail(e.target.value)}/><button className="primary" onClick={signIn}>Gửi liên kết</button></div></>}<button className="loginClose" onClick={()=>setShowLogin(false)}>Đóng</button></div>}
   {notice&&<div className="notice">{notice}<button onClick={()=>setNotice('')}><X size={15}/></button></div>}
   {view==='home'&&<><section className="welcome"><div><span className="eyebrow light">YOUR STUDY SPACE</span><h2>Học chắc từng câu.<br/>Tiến bộ mỗi ngày.</h2><p>Luyện tập chủ động, theo dõi kết quả và quay lại những câu hỏi bạn còn chưa chắc.</p><button className="primary" onClick={()=>start('all')}>Bắt đầu ôn tập <ChevronRight size={17}/></button></div><div className="welcomeArt"><div className="artCard"><div className="artCheck"><CheckCircle2/></div><b>Keep going!</b><span>Small steps, big progress.</span><div className="artBars"><i/><i/><i/><i/><i/></div></div></div></section>
    <section className="stats"><div className="stat"><span>Tổng số câu</span><b>{questions.length}</b><small>Trong ngân hàng hiện tại</small></div><div className="stat"><span>Đã trả lời</span><b>{answered}</b><small>{questions.length?Math.round(answered/questions.length*100):0}% tiến độ</small></div><div className="stat"><span>Trả lời đúng</span><b className="green">{correct}</b><small>Tỷ lệ đúng {answered?Math.round(correct/answered*100):0}%</small></div><div className="stat"><span>Trả lời sai</span><b className="red">{wrong}</b><small>Cần ưu tiên ôn lại</small></div></section>

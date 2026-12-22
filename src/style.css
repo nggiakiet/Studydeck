@@ -92,3 +92,73 @@ h3{font-size:calc(15px * var(--font-scale,1))}
 [data-theme="dark"] .numberGrid button.numWrong{background:#572d34;border-color:#e8757e;color:#ffd6d8}
 [data-theme="dark"] .numberGrid button.numSkipped{background:#55401f;border-color:#d7a344;color:#ffe5ae}
 [data-theme="dark"] .numberGrid button.here{outline-color:#91aaff}
+
+
+/* Question bank interface refresh */
+.bankPanel{padding:0;overflow:hidden}
+.bankHero{display:flex;align-items:center;gap:16px;padding:25px 27px;background:linear-gradient(115deg,#f4f6ff 0%,#fbfcff 58%,#f1f6ff 100%);border-bottom:1px solid #e9edf6}
+.bankHeroIcon{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border-radius:16px;background:#e4ebff;color:#4c68c5}
+.bankHeroText{min-width:0;flex:1}
+.bankHeroText .eyebrow{color:#6579bc;font-size:9px;letter-spacing:1.4px;font-weight:800}
+.bankHeroText h2{font:800 22px Manrope;color:#27334e;margin:4px 0 5px}
+.bankHeroText p{font-size:11px;color:#778198;line-height:1.65;margin:0;max-width:570px}
+.bankImport{white-space:nowrap;align-self:center}
+.bankSteps{display:flex;align-items:center;gap:12px;padding:16px 27px;border-bottom:1px solid #edf0f5;background:#fff}
+.bankSteps button{border:0;background:transparent;color:#9aa2b2;display:flex;align-items:center;gap:8px;font:600 11px 'DM Sans';cursor:pointer;padding:4px 0}
+.bankSteps button span{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#f0f2f6;color:#8b94a6;font-size:9px;font-weight:800}
+.bankSteps button.current{color:#405db8}
+.bankSteps button.current span{background:#e9eeff;color:#405db8}
+.bankSteps button:disabled{cursor:default;opacity:.65}
+.bankSteps>i{height:1px;width:34px;background:#e6e9f0}
+.bankSectionTitle{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:0;padding:24px 27px 15px}
+.bankSectionTitle h3{font:800 17px Manrope;color:#303b54;margin:4px 0 5px}
+.bankSectionTitle p{font-size:11px;color:#8b94a7;margin:0}
+.bankKicker{font-size:9px;font-weight:800;letter-spacing:1px;color:#8995b4}
+.bankTotal{display:grid;text-align:right;gap:2px}
+.bankTotal b{font:800 23px Manrope;color:#435fbd}
+.bankTotal span{font-size:9px;color:#939bad}
+.bankGrid{padding:0 27px 25px;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:13px}
+.bankCard{min-height:94px;padding:18px;border-radius:13px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.bankCard:hover:not(:disabled){transform:translateY(-2px);border-color:#aab9eb;box-shadow:0 8px 22px #324c9010}
+.bankCard>b{font:700 13px Manrope;color:#34415e}
+.bankCard>small{font-size:10px;color:#8993a8}
+.bankCard .subjectIcon{background:#edf1ff;color:#4c68c5}
+.examCard .subjectIcon{background:#eaf6f2;color:#329477}
+.bankQuestionTools{display:flex;gap:10px;padding:0 27px 16px}
+.bankQuestionTools .searchBox{min-width:0}
+.bankQuestionTools select{border:1px solid #e7eaf0;border-radius:8px;padding:0 12px;background:#fff;color:#6d768b;font:11px 'DM Sans'}
+.bankPanel>.tableWrap{margin:0 27px 24px}
+.bankFormat{margin:0 27px 22px;padding:11px 13px;border:1px solid #edf0f5;border-radius:9px;background:#fafbfe;color:#7e889d;font-size:10px}
+.bankFormat summary{cursor:pointer;font-weight:700;color:#687590}
+.bankFormat code{display:block;margin-top:10px;color:#4d66b4;font-size:10px;white-space:normal}
+.bankFormat p{font-size:10px;line-height:1.6;margin:7px 0 0}
+[data-theme="dark"] .bankHero{background:linear-gradient(115deg,#202b43,#1b2232);border-color:#30394d}
+[data-theme="dark"] .bankHeroIcon{background:#303f62;color:#b9c8ff}
+[data-theme="dark"] .bankHeroText h2,[data-theme="dark"] .bankSectionTitle h3{color:#edf1fa}
+[data-theme="dark"] .bankHeroText p,[data-theme="dark"] .bankSectionTitle p{color:#aab4c9}
+[data-theme="dark"] .bankSteps{background:#1b2232;border-color:#30394d}
+[data-theme="dark"] .bankSteps button.current{color:#bdcaff}
+[data-theme="dark"] .bankSteps button span{background:#30394d;color:#b5bfd2}
+[data-theme="dark"] .bankSteps button.current span{background:#34466d;color:#c7d4ff}
+[data-theme="dark"] .bankSteps>i{background:#3a465e}
+[data-theme="dark"] .bankCard>b{color:#e1e6f1}
+[data-theme="dark"] .bankCard .subjectIcon{background:#303f62;color:#b9c8ff}
+[data-theme="dark"] .examCard .subjectIcon{background:#23483f;color:#9be0c7}
+[data-theme="dark"] .bankQuestionTools select,[data-theme="dark"] .bankFormat{background:#202a3d;border-color:#30394d;color:#b5bfd2}
+[data-theme="dark"] .bankFormat summary{color:#d1daf0}
+@media(max-width:760px){
+ .bankHero{padding:19px 16px;flex-wrap:wrap;gap:12px}
+ .bankHeroIcon{width:44px;height:44px;flex-basis:44px;border-radius:12px}
+ .bankHeroText h2{font-size:19px}
+ .bankImport{margin-left:56px}
+ .bankSteps{padding:13px 16px;gap:7px;justify-content:space-between}
+ .bankSteps>i{width:auto;flex:1}
+ .bankSteps button{gap:5px;font-size:9px}
+ .bankSteps button span{width:22px;height:22px}
+ .bankSectionTitle{padding:20px 16px 13px}
+ .bankGrid{padding:0 16px 20px;grid-template-columns:1fr}
+ .bankQuestionTools{padding:0 16px 14px;flex-direction:column}
+ .bankQuestionTools select{padding:11px}
+ .bankPanel>.tableWrap{margin:0 16px 18px}
+ .bankFormat{margin:0 16px 18px}
+}

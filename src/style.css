@@ -80,3 +80,15 @@ h3{font-size:calc(15px * var(--font-scale,1))}
 [data-theme="dark"] .option.incorrect{background:#49272d!important;border-color:#f07880!important;color:#ffd3d5!important}
 [data-theme="dark"] .option.incorrect .optionLetter{background:#69343b!important;color:#ffe0e1!important}
 [data-theme="dark"] .optionCross{color:#ff9299}
+
+
+/* Trạng thái câu hỏi trong bảng điều hướng */
+.numberGrid button.numCorrect{background:#dff5e9;border:1px solid #55bd86;color:#176b49;font-weight:800}
+.numberGrid button.numWrong{background:#ffe3e4;border:1px solid #e77a80;color:#a92f38;font-weight:800}
+.numberGrid button.numSkipped{background:#fff1d6;border:1px solid #e6b34f;color:#94620c;font-weight:800}
+.numberGrid button.here{outline:2px solid #4569d4;outline-offset:2px;position:relative;z-index:1}
+.lgAmber{background:#e6ad3f}
+[data-theme="dark"] .numberGrid button.numCorrect{background:#174b39;border-color:#35b77d;color:#c6f5dc}
+[data-theme="dark"] .numberGrid button.numWrong{background:#572d34;border-color:#e8757e;color:#ffd6d8}
+[data-theme="dark"] .numberGrid button.numSkipped{background:#55401f;border-color:#d7a344;color:#ffe5ae}
+[data-theme="dark"] .numberGrid button.here{outline-color:#91aaff}

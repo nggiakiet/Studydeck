@@ -308,5 +308,284 @@
     "explanation": "Đáp án A. Chế tài là bộ phận nêu hậu quả pháp lý bất lợi mà chủ thể phải gánh chịu khi không thực hiện đúng quy định. Cụm “bị thu hồi giấy phép hoạt động” xác định hậu quả pháp lý đối với cơ sở không khắc phục đầy đủ vi phạm, nên là chế tài.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 10, trang 4",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Chức năng đối nội và đối ngoại của nhà nước",
+    "question": "Xét các hoạt động sau: (1) Bộ Y tế ký biên bản hợp tác với Tổ chức Y tế Thế giới; (2) Quốc hội thông qua Luật Khám bệnh, chữa bệnh; (3) Nhà nước tổ chức tiêm chủng mở rộng miễn phí cho trẻ em; (4) Việt Nam cử bệnh viện dã chiến tham gia lực lượng gìn giữ hòa bình Liên Hợp Quốc; (5) Cơ quan công an triệt phá đường dây buôn lậu thuốc qua biên giới. Có bao nhiêu hoạt động thuộc chức năng đối ngoại của nhà nước?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B (2 hoạt động). (1) Hợp tác với WHO và (4) cử bệnh viện dã chiến tham gia lực lượng gìn giữ hòa bình Liên Hợp Quốc là hoạt động đối ngoại, thể hiện quan hệ hợp tác quốc tế. (2) Ban hành luật, (3) tổ chức tiêm chủng và (5) đấu tranh chống buôn lậu trong lãnh thổ là hoạt động chủ yếu thuộc chức năng đối nội.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 1, trang 5 (OCR đã chuẩn hóa lỗi chính tả)",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Trực khám bệnh, chữa bệnh",
+    "question": "Theo Luật Khám bệnh, chữa bệnh năm 2023, thành phần trực khám bệnh, chữa bệnh gồm trực lãnh đạo, trực lâm sàng, trực cận lâm sàng và trực hậu cần - quản trị. Đối với Bệnh viện Đại học Y Dược TP. Hồ Chí Minh, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Được tự quyết định thành phần trực phù hợp với quy mô của bệnh viện."
+      },
+      {
+        "id": "B",
+        "text": "Thực hiện thành phần trực theo quy định đặc thù của Bộ trưởng Bộ Y tế."
+      },
+      {
+        "id": "C",
+        "text": "Được giảm bớt thành phần trực ngày lễ, tết, ngày nghỉ khi ít người bệnh."
+      },
+      {
+        "id": "D",
+        "text": "Phải bảo đảm đầy đủ cả bốn thành phần trực khám bệnh, chữa bệnh trên."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khoản 3 Điều 70 Luật Khám bệnh, chữa bệnh 2023 quy định trực khám bệnh, chữa bệnh ở bệnh viện phải bảo đảm đầy đủ các thành phần tại khoản 2, gồm trực lãnh đạo, lâm sàng, cận lâm sàng và hậu cần - quản trị. Quy định riêng của Bộ trưởng áp dụng cho cơ sở có giường nội trú/giường lưu hoặc cấp cứu ngoại viện mà không phải là bệnh viện.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 2; khoản 2, 3 Điều 70 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền từ chối khám bệnh, chữa bệnh",
+    "question": "Ông Thái (tỉnh táo) nhiều lần không chấp hành chỉ định lọc máu dù đã được bác sỹ tư vấn, vận động và việc này có nguy cơ đe dọa tính mạng ông. Theo Luật Khám bệnh, chữa bệnh năm 2023, bác sỹ",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phải chuyển ông Thái đến một cơ sở khác."
+      },
+      {
+        "id": "B",
+        "text": "Không được từ chối do có nguy cơ tử vong."
+      },
+      {
+        "id": "C",
+        "text": "Được quyết định bắt buộc chữa bệnh."
+      },
+      {
+        "id": "D",
+        "text": "Được từ chối khám bệnh, chữa bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khoản 5 Điều 40 Luật Khám bệnh, chữa bệnh 2023 cho phép người hành nghề từ chối khám bệnh, chữa bệnh khi người bệnh hoặc người đại diện không chấp hành chỉ định chẩn đoán, phương pháp chữa bệnh sau khi đã được tư vấn, vận động, thuyết phục và việc không chấp hành có nguy cơ gây hại đến sức khỏe, tính mạng người bệnh. Việc từ chối phải được hiểu trong phạm vi điều kiện luật định.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 3; khoản 5 Điều 40 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền rời khỏi cơ sở khám bệnh, chữa bệnh",
+    "question": "Bà Hạnh (tỉnh táo) điều trị lao phổi tại Bệnh viện K. Dù được bác sỹ tư vấn đầy đủ, bà vẫn muốn về nhà trước khi kết thúc đợt điều trị. Theo pháp luật khám bệnh, chữa bệnh, bệnh viện cần xử lý như thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không cho bà về, vì bệnh lao là trường hợp bắt buộc chữa bệnh."
+      },
+      {
+        "id": "B",
+        "text": "Cho bà về khi có cam kết bà và người nhà không được khiếu nại."
+      },
+      {
+        "id": "C",
+        "text": "Cho bà về khi bà có cam kết tự chịu trách nhiệm bằng văn bản."
+      },
+      {
+        "id": "D",
+        "text": "Không cho bà về, vì việc rời viện như vậy là trái chỉ định điều trị."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Khoản 2 Điều 13 Luật Khám bệnh, chữa bệnh 2023 quy định người bệnh được rời khỏi cơ sở khám bệnh, chữa bệnh khi chưa kết thúc điều trị trái với chỉ định của người hành nghề nhưng phải cam kết tự chịu trách nhiệm bằng văn bản, trừ trường hợp bắt buộc chữa bệnh tại khoản 1 Điều 82. Dữ kiện đề bài không cho thấy bà Hạnh thuộc trường hợp bắt buộc chữa bệnh.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 4; khoản 2 Điều 13 và khoản 1 Điều 82 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Bồi thường khi xảy ra tai biến y khoa",
+    "question": "Chị L. biết mình bị dị ứng với kháng sinh beta-lactam nhưng giấu bác sỹ tiền sử này. Sau khi được tiêm kháng sinh cùng nhóm tại Bệnh viện K, chị bị sốc phản vệ, để lại tổn thương não. Gia đình chị L. yêu cầu Bệnh viện K bồi thường. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ bồi thường một phần, vì người bệnh và người hành nghề cùng có lỗi gây ra tai biến."
+      },
+      {
+        "id": "B",
+        "text": "Có thể phải bồi thường, tùy thuộc vào việc bác sỹ đã làm đúng quy trình chuyên môn."
+      },
+      {
+        "id": "C",
+        "text": "Phải bồi thường, vì sốc phản vệ là tai biến xảy ra trong khi điều trị tại Bệnh viện K."
+      },
+      {
+        "id": "D",
+        "text": "Không phải bồi thường, vì tai biến do người bệnh tự gây ra khi giấu tiền sử dị ứng."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D theo dữ kiện đề bài. Điểm d khoản 2 Điều 100 Luật Khám bệnh, chữa bệnh 2023 loại trừ trách nhiệm bồi thường của cơ sở khám bệnh, chữa bệnh trong trường hợp tai biến y khoa do người bệnh tự gây ra. Việc người bệnh biết rõ tiền sử dị ứng nhưng cố ý không cung cấp thông tin là tình tiết quyết định của câu hỏi.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 5; điểm d khoản 2 Điều 100 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D4-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Sai sót chuyên môn kỹ thuật và trách nhiệm chăm sóc",
+    "question": "Bác sỹ T trực đêm tại khoa Nội. Các chỉ định, y lệnh của T đều đúng phác đồ. Sau khi đi buồng, T rời khoa đi uống cà phê 2 giờ, không bàn giao và tắt điện thoại. Trong thời gian đó, người bệnh A trở nặng; điều dưỡng không liên lạc được với T và người bệnh A tử vong. Hội đồng chuyên môn xác minh các tình tiết trên là đúng. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng về chuyên môn kỹ thuật của bác sỹ T?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không có sai sót, vì các y lệnh của bác sỹ T đều đúng phác đồ."
+      },
+      {
+        "id": "B",
+        "text": "Có sai sót, vì bác sỹ T đang trong phiên trực."
+      },
+      {
+        "id": "C",
+        "text": "Không có sai sót, vì đây chỉ là vi phạm kỷ luật lao động, bị xử lý theo nội quy."
+      },
+      {
+        "id": "D",
+        "text": "Có sai sót, vì bác sỹ T vi phạm trách nhiệm trong chăm sóc, điều trị người bệnh."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Đánh giá sai sót không chỉ xem xét tính đúng đắn của y lệnh mà còn phải xem xét toàn bộ trách nhiệm chăm sóc, theo dõi và xử trí người bệnh. Bác sỹ đang trực nhưng tự ý rời vị trí, không bàn giao và không bảo đảm khả năng liên lạc khi người bệnh diễn biến nặng là vi phạm trách nhiệm chăm sóc, điều trị. Cần phân biệt vi phạm này với việc chỉ đơn thuần có y lệnh đúng phác đồ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 6",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D4-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Cấu trúc quy phạm pháp luật",
+    "question": "“Người hành nghề được phép tạm rời khỏi nơi làm việc trong trường hợp bị người khác đe dọa đến sức khỏe, tính mạng nhưng phải báo cáo ngay với người chịu trách nhiệm chuyên môn hoặc người trực lãnh đạo”. Phần “được phép tạm rời khỏi nơi làm việc” và “phải báo cáo ngay với người chịu trách nhiệm chuyên môn hoặc người trực lãnh đạo” là bộ phận nào của quy phạm pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quy định."
+      },
+      {
+        "id": "B",
+        "text": "Nghĩa vụ."
+      },
+      {
+        "id": "C",
+        "text": "Giả định."
+      },
+      {
+        "id": "D",
+        "text": "Chế tài."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Quy định là bộ phận nêu cách xử sự mà chủ thể được phép, phải hoặc không được phép thực hiện. Cả quyền được tạm rời khỏi nơi làm việc và yêu cầu phải báo cáo đều thể hiện cách xử sự. Tình huống bị đe dọa sức khỏe, tính mạng là giả định.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 8; khoản 3 Điều 43 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Người bệnh không có thân nhân",
+    "question": "9 giờ ngày 10/3, Bệnh viện M phát hiện một bé trai khoảng 4 tháng tuổi bị bỏ rơi tại khoa Nhi. Đến 9 giờ ngày 12/3, bệnh viện vẫn chưa xác định được thân nhân của bé. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện phải làm gì?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Báo Ủy ban nhân dân cấp xã nơi bệnh viện đặt trụ sở tìm thân nhân; nuôi dưỡng bé đến khi tìm được thân nhân."
+      },
+      {
+        "id": "B",
+        "text": "Báo Ủy ban nhân dân cấp xã nơi bệnh viện đặt trụ sở tìm thân nhân; khi bé đủ 06 tháng tuổi mới lập hồ sơ trợ giúp."
+      },
+      {
+        "id": "C",
+        "text": "Báo Ủy ban nhân dân cấp xã nơi bệnh viện đặt trụ sở tìm thân nhân; lập hồ sơ đưa bé vào cơ sở trợ giúp xã hội."
+      },
+      {
+        "id": "D",
+        "text": "Báo công an cấp xã nơi bệnh viện đặt trụ sở tìm thân nhân; lập hồ sơ đưa bé vào cơ sở trợ giúp xã hội."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Khoản 2 Điều 72 Luật Khám bệnh, chữa bệnh 2023 quy định trong 48 giờ kể từ khi tiếp nhận mà vẫn không xác định được thân nhân, cơ sở phải thông báo UBND cấp xã nơi đặt trụ sở để tìm thân nhân. Đối với trẻ em dưới 06 tháng tuổi bị bỏ rơi tại cơ sở khám bệnh, chữa bệnh, cơ sở còn phải lập hồ sơ đề nghị tiếp nhận vào cơ sở trợ giúp xã hội. Mốc 48 giờ trong đề bài đã đến.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 9; khoản 2 Điều 72 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hội đồng chuyên môn và xung đột lợi ích",
+    "question": "Bệnh viện tỉnh P thành lập Hội đồng chuyên môn để xem xét sai sót chuyên môn kỹ thuật của bác sỹ M. Bệnh viện mời bác sỹ chuyên khoa II K, là bố vợ của bác sỹ M và đang công tác tại bệnh viện, làm thành viên hội đồng. Phía người bệnh phản đối việc mời ông K. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phản đối không có căn cứ, vì người bệnh chỉ được phản đối các kết luận của hội đồng."
+      },
+      {
+        "id": "B",
+        "text": "Phản đối có căn cứ, vì việc mời ông K không bảo đảm yêu cầu không xung đột lợi ích."
+      },
+      {
+        "id": "C",
+        "text": "Phản đối có căn cứ, vì hội đồng cấp cơ sở không được có người đang làm tại bệnh viện."
+      },
+      {
+        "id": "D",
+        "text": "Phản đối không có căn cứ, vì Luật không có bất kỳ quy định nào điều chỉnh vấn đề này."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Khoản 3 Điều 101 Luật Khám bệnh, chữa bệnh 2023 yêu cầu việc trưng cầu chuyên gia tham gia Hội đồng chuyên môn phải bảo đảm khách quan, không xung đột lợi ích. Quan hệ bố vợ - con rể giữa thành viên dự kiến và bác sỹ bị xem xét là tình tiết cho thấy nguy cơ xung đột lợi ích, nên phản đối có căn cứ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 4 – Câu 10; khoản 3 Điều 101 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
   }
 ]

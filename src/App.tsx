@@ -32,16 +32,17 @@ const App=()=> {
  const [user,setUser]=useState<any>(null);
  const [loading,setLoading]=useState(true);
  const [showLogin,setShowLogin]=useState(false);
+ const [loadedScope,setLoadedScope]=useState('guest');
  const [theme,setTheme]=useState<'light'|'dark'>(()=>(localStorage.getItem('studydeck-theme') as 'light'|'dark')||'light');
  const [fontScale,setFontScale]=useState<number>(()=>Number(localStorage.getItem('studydeck-font-scale')||1));
 
  useEffect(()=>{fetch(seedUrl).then(r=>r.json()).then(setQuestions).finally(()=>setLoading(false));},[]);
- useEffect(()=>{localStorage.setItem(progressKey(user?.id),JSON.stringify(progress));},[progress,user?.id]);
- useEffect(()=>{localStorage.setItem(bookmarkKey(user?.id),JSON.stringify(bookmarks));},[bookmarks,user?.id]);
+ useEffect(()=>{if(loadedScope===(user?.id||'guest'))localStorage.setItem(progressKey(user?.id),JSON.stringify(progress));},[progress,user?.id,loadedScope]);
+ useEffect(()=>{if(loadedScope===(user?.id||'guest'))localStorage.setItem(bookmarkKey(user?.id),JSON.stringify(bookmarks));},[bookmarks,user?.id,loadedScope]);
  useEffect(()=>{document.documentElement.dataset.theme=theme;localStorage.setItem('studydeck-theme',theme);},[theme]);
  useEffect(()=>{document.documentElement.style.setProperty('--font-scale',String(fontScale));localStorage.setItem('studydeck-font-scale',String(fontScale));},[fontScale]);
  useEffect(()=>{if(!supabase)return; supabase.auth.getSession().then(({data})=>setUser(data.session?.user||null)); const {data}=supabase.auth.onAuthStateChange((_e,s)=>setUser(s?.user||null));return()=>data.subscription.unsubscribe();},[]);
- useEffect(()=>{setProgress(readLocal(progressKey(user?.id)));try{setBookmarks(JSON.parse(localStorage.getItem(bookmarkKey(user?.id))||'[]'))}catch{setBookmarks([])}if(!supabase||!user)return;(async()=>{const {data,error}=await supabase.from('user_question_state').select('*').eq('user_id',user.id);if(error){setNotice('Cần chạy supabase-schema.sql để bật lưu tiến độ theo tài khoản.');return;}if(data){setProgress(old=>({...old,...Object.fromEntries(data.filter((x:any)=>x.status&&x.status!=='unanswered').map((x:any)=>[x.question_id,{question_id:x.question_id,selected:x.selected||[],status:x.status,updated_at:x.updated_at}]))}));setBookmarks(data.filter((x:any)=>x.bookmarked).map((x:any)=>x.question_id));}})();},[user]);
+ useEffect(()=>{setProgress(readLocal(progressKey(user?.id)));setLoadedScope(user?.id||'guest');try{setBookmarks(JSON.parse(localStorage.getItem(bookmarkKey(user?.id))||'[]'))}catch{setBookmarks([])}if(!supabase||!user)return;(async()=>{const {data,error}=await supabase.from('user_question_state').select('*').eq('user_id',user.id);if(error){setNotice('Cần chạy supabase-schema.sql để bật lưu tiến độ theo tài khoản.');return;}if(data){setProgress(old=>({...old,...Object.fromEntries(data.filter((x:any)=>x.status&&x.status!=='unanswered').map((x:any)=>[x.question_id,{question_id:x.question_id,selected:x.selected||[],status:x.status,updated_at:x.updated_at}]))}));setBookmarks(data.filter((x:any)=>x.bookmarked).map((x:any)=>x.question_id));}})();},[user]);
  const answered=Object.values(progress).filter(x=>x.status==='correct'||x.status==='wrong').length;
  const correct=Object.values(progress).filter(x=>x.status==='correct').length;
  const wrong=Object.values(progress).filter(x=>x.status==='wrong').length;

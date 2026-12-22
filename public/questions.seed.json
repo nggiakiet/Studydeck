@@ -2447,5 +2447,315 @@
     "explanation": "Đáp án A. Quyền đặt ra và thu thuế bắt buộc là đặc trưng quyền lực công của nhà nước nhằm tạo nguồn tài chính thực hiện chức năng, nhiệm vụ. Tổ chức xã hội - nghề nghiệp cũng có quy chế bắt buộc với hội viên, bộ máy quản lý và có thể thu hội phí, nhưng không có quyền lực thu thuế như nhà nước.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 20 – Câu 10",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Đồng ý phẫu thuật đối với người bệnh chưa thành niên",
+    "question": "Em Lan (17 tuổi, tỉnh táo) bị viêm ruột thừa, được bác sỹ chỉ định mổ (chưa đến mức cấp cứu khẩn cấp). Lan tự ký giấy đồng ý mổ. Mẹ của Lan có mặt tại bệnh viện; sau khi được tư vấn đầy đủ, bà vẫn phản đối mổ và muốn đưa con về điều trị bằng thuốc nam. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện xử lý như thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Người trực lãnh đạo quyết định mổ để bảo vệ lợi ích tốt nhất cho Lan."
+      },
+      {
+        "id": "B",
+        "text": "Làm theo quyết định của mẹ Lan, nhưng phải cam kết bằng văn bản."
+      },
+      {
+        "id": "C",
+        "text": "Tiến hành mổ, vì Lan là người thành niên, tỉnh táo và tự ký đồng ý."
+      },
+      {
+        "id": "D",
+        "text": "Phải có ý kiến của cả cha và mẹ, vì một mình mẹ không đủ quyết định."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Lan 17 tuổi vẫn là người chưa thành niên. Theo khoản 3 Điều 15 Luật Khám bệnh, chữa bệnh 2023, trường hợp người bệnh chưa thành niên được thực hiện theo quyết định của người đại diện theo pháp luật (ở đây là mẹ). Nếu người đại diện yêu cầu đưa người bệnh ra khỏi cơ sở trái chỉ định, cần có cam kết tự chịu trách nhiệm bằng văn bản theo Điều 77. Không bắt buộc cả cha và mẹ cùng ký trong mọi trường hợp.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 1; khoản 3 Điều 15 và khoản 5 Điều 77 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Khách thể của quan hệ pháp luật",
+    "question": "Bệnh viện X ký hợp đồng mua của Công ty Y 10 máy thở, giá 5 tỷ đồng, giao hàng trong 30 ngày. Khách thể của Bệnh viện X trong quan hệ pháp luật này là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 tỷ đồng tiền thanh toán theo hợp đồng."
+      },
+      {
+        "id": "B",
+        "text": "10 máy thở mà Bệnh viện X muốn có được."
+      },
+      {
+        "id": "C",
+        "text": "Quyền được nhận máy thở đúng thời hạn."
+      },
+      {
+        "id": "D",
+        "text": "Nghĩa vụ thanh toán 5 tỷ đồng cho Công ty Y."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Khách thể của quan hệ pháp luật là lợi ích vật chất hoặc tinh thần mà các chủ thể hướng tới. Trong hợp đồng mua bán này, lợi ích vật chất mà Bệnh viện X hướng tới là nhận 10 máy thở. Quyền và nghĩa vụ thanh toán/giao hàng là nội dung của quan hệ pháp luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 2",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Thay thế người đại diện của người bệnh",
+    "question": "Ông Khải (56 tuổi, minh mẫn) chọn cháu ruột làm người đại diện trong khám bệnh, chữa bệnh. Sau đó ông rơi vào hôn mê, các con ông thống nhất lựa chọn người con gái út làm người đại diện. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Các con được thay thế, vì là thành viên gia đình của người bệnh."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ được thay thế khi đã có quyết định của Tòa án nhân dân."
+      },
+      {
+        "id": "C",
+        "text": "Bệnh viện quyết định người đại diện khi người bệnh hôn mê."
+      },
+      {
+        "id": "D",
+        "text": "Không được thay thế, vì việc thay thế phải được ông Khải đồng ý."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Ông Khải là người thành niên đã tự lựa chọn người đại diện theo điểm a khoản 2 Điều 8. Theo điểm a khoản 3 Điều 8, việc thay thế người đại diện này phải có xác nhận của người bệnh. Khi ông Khải đã hôn mê và không thể xác nhận, các con không thể tự thay thế người đại diện do ông đã lựa chọn chỉ bằng sự thống nhất của gia đình.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 3; điểm a khoản 2 và điểm a khoản 3 Điều 8 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các trường hợp bắt buộc chữa bệnh",
+    "question": "Xét các trường hợp: (1) Anh Q mắc bệnh tâm thần, thường xuyên bỏ nhà đi nhưng không gây nguy hại cho ai; (2) Chị M mắc bệnh trầm cảm, có ý tưởng tự sát; (3) Ông N mắc bệnh tâm thần, đang kích động, đập phá tài sản của hàng xóm; (4) Bà P mắc bệnh lao phổi, từ chối điều trị; (5) Ông S được chẩn đoán xác định mắc bệnh truyền nhiễm nhóm A; (6) Anh T nghiện rượu nặng, gia đình làm đơn đề nghị bắt buộc chữa bệnh. Theo pháp luật khám bệnh, chữa bệnh, có bao nhiêu trường hợp bắt buộc chữa bệnh?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A (3 trường hợp: 2, 3 và 5). Điều 82 Luật Khám bệnh, chữa bệnh 2023 quy định bắt buộc chữa bệnh đối với người mắc bệnh truyền nhiễm nhóm A; người trầm cảm có ý tưởng, hành vi tự sát; người mắc bệnh tâm thần ở trạng thái kích động có khả năng gây nguy hại cho bản thân, người khác hoặc phá hoại tài sản. Chỉ mắc bệnh tâm thần nhưng không có dấu hiệu nguy hại, mắc lao phổi hoặc nghiện rượu nặng không tự động thuộc các trường hợp này.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 4; khoản 1 Điều 82 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử lý trường hợp tử vong trước khi đến cơ sở",
+    "question": "Trường hợp người bệnh tử vong trước khi đến cơ sở khám bệnh, chữa bệnh nhưng không thể liên hệ với thân nhân thì cơ sở khám bệnh, chữa bệnh cần phải làm gì?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thông báo cho UBND cấp xã nơi người đó cư trú trong vòng 24 giờ."
+      },
+      {
+        "id": "B",
+        "text": "Thông báo cho UBND cấp xã nơi cơ sở đặt trụ sở trong vòng 48 giờ."
+      },
+      {
+        "id": "C",
+        "text": "Cấp giấy báo tử, kiểm thảo tử vong, hoàn thiện và lưu trữ hồ sơ bệnh án."
+      },
+      {
+        "id": "D",
+        "text": "Thông báo cho UBND cấp xã nơi cơ sở đặt trụ sở trong vòng 24 giờ."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Điểm b khoản 1 Điều 73 Luật Khám bệnh, chữa bệnh 2023 quy định nếu người được đưa đến cơ sở đã tử vong trước khi đến và không có giấy tờ tùy thân hoặc không thể liên hệ thân nhân, cơ sở phải thông báo UBND cấp xã nơi cơ sở đặt trụ sở trong vòng 24 giờ kể từ khi tiếp nhận thi thể. Không phải UBND nơi người đó cư trú.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 5; điểm b khoản 1 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hiệu lực hồi tố của văn bản quy phạm pháp luật",
+    "question": "Nội dung nào không đúng về hiệu lực trở về trước (hồi tố) của văn bản quy phạm pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không quy định trách nhiệm pháp lý nặng hơn đối với hành vi đã thực hiện trước đó."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ được quy định trong trường hợp cần thiết để bảo đảm lợi ích chung của xã hội."
+      },
+      {
+        "id": "C",
+        "text": "Được quy định trách nhiệm pháp lý mới với hành vi đã thực hiện nhưng chưa bị xử lý."
+      },
+      {
+        "id": "D",
+        "text": "Không quy định trách nhiệm pháp lý mới với hành vi trước đó chưa coi là vi phạm."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Nguyên tắc về hồi tố không cho phép đặt ra trách nhiệm pháp lý mới hoặc nặng hơn đối với hành vi đã xảy ra trước thời điểm văn bản có hiệu lực, đặc biệt khi tại thời điểm thực hiện hành vi đó chưa bị coi là vi phạm. Vì vậy phát biểu C là không đúng.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 6; Luật Ban hành văn bản quy phạm pháp luật về hiệu lực trở về trước",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các hình thức thực hiện pháp luật",
+    "question": "Bác sỹ H đang nuôi con 18 tháng tuổi. Khi xảy ra dịch bệnh truyền nhiễm nhóm A, chị nhận quyết định điều động của Sở Y tế và tự nguyện lên vùng dịch tham gia khám bệnh, chữa bệnh. Hành vi của bác sỹ H là hình thức thực hiện pháp luật nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sử dụng pháp luật."
+      },
+      {
+        "id": "B",
+        "text": "Tuân thủ pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Thi hành pháp luật."
+      },
+      {
+        "id": "D",
+        "text": "Áp dụng pháp luật."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Người đang nuôi con dưới 24 tháng tuổi thuộc trường hợp được miễn nghĩa vụ chấp hành quyết định huy động, điều động, trừ khi tự nguyện. Bác sỹ H có quyền từ chối nhưng tự nguyện tham gia, tức là chủ động thực hiện quyền mà pháp luật cho phép: sử dụng pháp luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 7; điểm a khoản 3 Điều 47 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hoạt động trở lại sau đình chỉ",
+    "question": "Phòng khám đa khoa H bị Sở Y tế đình chỉ hoạt động 6 tháng do vi phạm điều kiện hoạt động. Sau 2 tháng, phòng khám đã khắc phục đầy đủ các nội dung yêu cầu trong văn bản đình chỉ. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phòng khám chờ hết thời hạn đình chỉ mới được hoạt động trở lại."
+      },
+      {
+        "id": "B",
+        "text": "Phòng khám được hoạt động trở lại ngay từ khi khắc phục xong."
+      },
+      {
+        "id": "C",
+        "text": "Phòng khám phải làm thủ tục đề nghị cấp mới giấy phép hoạt động."
+      },
+      {
+        "id": "D",
+        "text": "Sở Y tế xem xét, quyết định cho phép phòng khám hoạt động trở lại."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Việc đã khắc phục đầy đủ vi phạm không đồng nghĩa cơ sở được tự động hoạt động trở lại. Cơ quan có thẩm quyền đình chỉ phải xem xét việc khắc phục và quyết định cho phép hoạt động trở lại theo trình tự pháp luật; phòng khám không tự mở cửa chỉ dựa vào đánh giá của mình.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 8",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D23-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Sử dụng ngôn ngữ và người phiên dịch",
+    "question": "Bác sỹ Kim (người Hàn Quốc) đăng ký hành nghề tại một bệnh viện ở Việt Nam, ngôn ngữ đăng ký là tiếng Hàn. Xét các trường hợp bác sỹ Kim khám bệnh bằng tiếng Hàn: (1) Người bệnh là người Mỹ, không biết tiếng Hàn; (2) Người bệnh là người Nhật Bản, sử dụng thành thạo tiếng Hàn; (3) Khám bệnh nhân đạo theo đợt cho người dân ở một tỉnh miền núi; (4) Chuyển giao kỹ thuật theo thỏa thuận giữa bệnh viện với một bệnh viện Hàn Quốc; (5) Người bệnh là người Hàn Quốc. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu trường hợp bắt buộc phải có người phiên dịch?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (3 trường hợp: 1, 3 và 4). Theo khoản 2 Điều 21, người hành nghề nước ngoài được dùng ngôn ngữ khác tiếng Việt với người bệnh nước ngoài không có cùng ngôn ngữ mẹ đẻ/không dùng được ngôn ngữ đăng ký, hoặc trong hoạt động nhân đạo theo đợt và chuyển giao kỹ thuật theo thỏa thuận. Khoản 3 yêu cầu có phiên dịch trong các trường hợp thuộc điểm b và c khoản 2. Người bệnh nói thành thạo tiếng Hàn hoặc có cùng ngôn ngữ mẹ đẻ với bác sỹ thuộc điểm a, không thuộc trường hợp bắt buộc phiên dịch theo khoản 3.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 9; Điều 21 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D23-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hồ sơ bệnh án điện tử",
+    "question": "Nội dung nào đúng về hồ sơ bệnh án điện tử?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có giá trị pháp lý như hồ sơ bệnh án được lập bằng giấy."
+      },
+      {
+        "id": "B",
+        "text": "Được lưu trữ với thời hạn ngắn hơn hồ sơ bệnh án giấy."
+      },
+      {
+        "id": "C",
+        "text": "Có giá trị pháp lý khi được in ra, vì có đủ chữ ký và dấu."
+      },
+      {
+        "id": "D",
+        "text": "Lập thay hồ sơ giấy khi người bệnh có văn bản yêu cầu."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Khoản 1 Điều 69 Luật Khám bệnh, chữa bệnh 2023 quy định hồ sơ bệnh án được lập bằng giấy hoặc bản điện tử có giá trị pháp lý như nhau. Hồ sơ điện tử không chỉ có giá trị sau khi in ra; thời hạn lưu trữ và yêu cầu lập hồ sơ thực hiện theo quy định pháp luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 10; khoản 1 Điều 69 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
   }
 ]

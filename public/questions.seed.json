@@ -2757,5 +2757,36 @@
     "explanation": "Đáp án A. Khoản 1 Điều 69 Luật Khám bệnh, chữa bệnh 2023 quy định hồ sơ bệnh án được lập bằng giấy hoặc bản điện tử có giá trị pháp lý như nhau. Hồ sơ điện tử không chỉ có giá trị sau khi in ra; thời hạn lưu trữ và yêu cầu lập hồ sơ thực hiện theo quy định pháp luật.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 23 – Câu 10; khoản 1 Điều 69 Luật Khám bệnh, chữa bệnh 2023",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D4-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử lý trường hợp tử vong",
+    "question": "Ông X tử vong tại Bệnh viện K lúc 8 giờ ngày 01/3, không có người nhận thi thể. Đến 7 giờ ngày 02/3, bệnh viện thông báo cho UBND cấp xã nơi bệnh viện đặt trụ sở. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bệnh viện thông báo đúng hạn; UBND cấp xã phải mai táng chậm nhất 7 giờ ngày 04/3."
+      },
+      {
+        "id": "B",
+        "text": "Bệnh viện thông báo trễ hạn, vì phải thông báo trước 24 giờ của ngày ông X tử vong."
+      },
+      {
+        "id": "C",
+        "text": "Bệnh viện thông báo đúng hạn; UBND cấp xã phải mai táng chậm nhất 8 giờ ngày 03/3."
+      },
+      {
+        "id": "D",
+        "text": "Bệnh viện thông báo trễ hạn, vì phải thông báo ngay khi xác định không có người nhận."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điểm b khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023 yêu cầu bệnh viện thông báo UBND cấp xã nơi đặt trụ sở trong vòng 24 giờ kể từ khi người bệnh tử vong. Từ 8 giờ ngày 01/3 đến 7 giờ ngày 02/3 là 23 giờ, nên đúng hạn. UBND cấp xã có trách nhiệm tiếp nhận và tổ chức mai táng chậm nhất 48 giờ kể từ khi nhận thông báo; tính từ 7 giờ ngày 02/3 thì hạn cuối là 7 giờ ngày 04/3.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 24 – Câu 8 (cùng dạng với Đề 4 – Câu 7); điểm b khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
   }
 ]

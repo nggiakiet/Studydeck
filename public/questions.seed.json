@@ -1827,5 +1827,315 @@
     "explanation": "Đáp án A. Nguyên thủ quốc gia là vua và quyền kế vị theo thế tập cho thấy hình thức quân chủ. Nghị viện được bầu và Chính phủ chịu trách nhiệm trước Nghị viện cho thấy quyền lực nhà vua bị giới hạn bởi cơ chế đại diện, nên là quân chủ hạn chế (quân chủ lập hiến), không phải quân chủ tuyệt đối.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 12 – Câu 10",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hiệu lực theo thời gian của văn bản pháp luật",
+    "question": "Luật X được Quốc hội thông qua ngày 09/01/2023, có hiệu lực từ ngày 01/01/2024 và không có quy định về hiệu lực trở về trước. Ngày 15/6/2023, Phòng khám A thực hiện một hành vi mà Luật X quy định là vi phạm, còn văn bản cũ không cấm. Ngày 10/02/2024, hành vi bị phát hiện. Nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xử lý theo Luật X, vì hành vi bị phát hiện khi Luật X đã có hiệu lực."
+      },
+      {
+        "id": "B",
+        "text": "Không xử lý theo Luật X, vì hành vi xảy ra trước khi Luật X có hiệu lực."
+      },
+      {
+        "id": "C",
+        "text": "Xử lý theo Luật X, vì Luật X đã được thông qua trước khi thực hiện hành vi."
+      },
+      {
+        "id": "D",
+        "text": "Xử lý theo văn bản cũ, vì văn bản cũ có hiệu lực khi thực hiện hành vi."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Nguyên tắc chung là văn bản quy phạm pháp luật được áp dụng đối với hành vi xảy ra trong thời gian văn bản có hiệu lực; không áp dụng hồi tố để đặt ra trách nhiệm bất lợi cho hành vi đã thực hiện trước ngày có hiệu lực nếu văn bản không quy định hồi tố. Ngày phát hiện vi phạm không làm thay đổi thời điểm xảy ra hành vi.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 1",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Áp dụng tương tự pháp luật",
+    "question": "Bà H làm chủ một dây hụi có 10 hụi viên. Các hụi viên đóng tiền đầy đủ, nhưng giữa chừng bà H tự ý ngưng khui hụi và không hoàn trả tiền đã thu. Tại thời điểm xét xử, pháp luật chưa có quy định cụ thể về trách nhiệm của chủ hụi trong trường hợp này. Tòa án vận dụng các quy định của Bộ luật Dân sự về hợp đồng vay tài sản và nghĩa vụ trả tiền để buộc bà H hoàn trả tiền cho các hụi viên. Việc làm của Tòa án là áp dụng",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Án lệ."
+      },
+      {
+        "id": "B",
+        "text": "Tương tự pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Lẽ công bằng."
+      },
+      {
+        "id": "D",
+        "text": "Tập quán."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Áp dụng tương tự pháp luật là vận dụng quy phạm điều chỉnh quan hệ pháp luật tương tự khi quan hệ đang giải quyết chưa có quy phạm trực tiếp điều chỉnh, trên cơ sở các điều kiện luật định. Tòa án dùng quy định về hợp đồng vay tài sản và nghĩa vụ trả tiền để giải quyết quan hệ hụi trong tình huống đề bài.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 2; Bộ luật Dân sự 2015 về áp dụng tập quán, áp dụng tương tự pháp luật và lẽ công bằng",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Người đại diện của người bệnh",
+    "question": "Ông Sáu (75 tuổi, lú lẫn nặng, không có vợ con) được bà Năm (hàng xóm) tự nguyện chăm sóc và đưa vào viện. Trước đó ông không có văn bản thể hiện nguyện vọng về khám bệnh, chữa bệnh; không có người đại diện theo ủy quyền, theo pháp luật hoặc do gia đình lựa chọn. Bác sỹ chỉ định phẫu thuật (không phải cấp cứu). Theo Luật Khám bệnh, chữa bệnh năm 2023, ai quyết định việc phẫu thuật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Người chịu trách nhiệm chuyên môn hoặc người trực lãnh đạo bệnh viện."
+      },
+      {
+        "id": "B",
+        "text": "Bà Năm, người hàng xóm tự nguyện chăm sóc và đưa ông Sáu vào viện."
+      },
+      {
+        "id": "C",
+        "text": "Bác sỹ trực tiếp chỉ định và thực hiện ca phẫu thuật cho ông Sáu."
+      },
+      {
+        "id": "D",
+        "text": "Chủ tịch UBND cấp xã nơi ông Sáu cư trú thường xuyên."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Điểm đ khoản 2 Điều 8 Luật Khám bệnh, chữa bệnh 2023 ghi nhận người không thuộc các nhóm đại diện trước đó nhưng tự nguyện thực hiện nghĩa vụ của người bệnh theo Bộ luật Dân sự cũng có thể là người đại diện. Bà Năm tự nguyện chăm sóc và đưa ông Sáu vào viện; trong bối cảnh không có người đại diện khác, bà có thể thực hiện vai trò đại diện trong phạm vi luật định.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 3; điểm đ khoản 2 Điều 8 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D16-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Vi phạm pháp luật trong khám bệnh, chữa bệnh",
+    "question": "Xét các trường hợp: (1) Sinh viên y khoa năm 4 trên đường đi học gặp người ngừng tim do tai nạn giao thông, ép tim ngoài lồng ngực khiến nạn nhân gãy xương sườn; (2) Người bệnh giấu tiền sử dị ứng thuốc, bác sỹ cũng không khai thác tiền sử dị ứng trước khi tiêm, người bệnh bị sốc phản vệ; (3) Bác sỹ không cho người bệnh tay chân miệng rời viện vì cho rằng đây là bệnh truyền nhiễm nhóm A thuộc diện bắt buộc chữa bệnh; (4) Bác sỹ đang bị Tòa án cấm hành nghề được huy động tham gia khám, điều trị trong đợt chống dịch; (5) Bác sỹ người Nhật Bản có giấy phép hành nghề, chưa đăng ký hành nghề tại Việt Nam, tham gia đoàn khám nhân đạo theo đợt 3 ngày có người phiên dịch. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu trường hợp vi phạm pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (3 trường hợp: 2, 3 và 4). (1) Sơ cứu/cấp cứu cộng đồng do người có kiến thức hoặc được đào tạo được pháp luật cho phép; (5) khám nhân đạo theo đợt là trường hợp được miễn đăng ký hành nghề khi đáp ứng điều kiện áp dụng cho người nước ngoài. (2) Có vi phạm nghĩa vụ cung cấp thông tin trung thực của người bệnh và nghĩa vụ khai thác thông tin chuyên môn của bác sỹ; (3) tay chân miệng không mặc nhiên thuộc nhóm A nên không thể tự áp dụng bắt buộc chữa bệnh; (4) quyết định huy động không xóa bỏ lệnh cấm hành nghề đang có hiệu lực của Tòa án.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 4; Điều 17, 20, 21, 61 và 82 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D16-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền lựa chọn phương pháp chữa bệnh",
+    "question": "Ông Lộc (60 tuổi, tỉnh táo) bị sỏi túi mật gây viêm tái phát nhiều lần. Bác sỹ T chỉ định mổ cắt túi mật, giải thích đầy đủ rằng nếu chỉ điều trị nội khoa, nguy cơ viêm hoại tử, thủng túi mật cao hơn nhiều so với phẫu thuật. Ông Lộc vẫn chọn điều trị nội khoa. Theo Luật Khám bệnh, chữa bệnh năm 2023, bác sỹ T cần xử lý như thế nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hỏi ý kiến thân nhân và ghi nhận bằng văn bản lưu trong hồ sơ bệnh án."
+      },
+      {
+        "id": "B",
+        "text": "Xin quyết định của trực lãnh đạo, vì ông Lộc không chấp hành chỉ định."
+      },
+      {
+        "id": "C",
+        "text": "Từ chối điều trị tiếp, vì lựa chọn của ông Lộc gây nguy hiểm tính mạng."
+      },
+      {
+        "id": "D",
+        "text": "Tôn trọng lựa chọn, ghi nhận cam kết bằng văn bản và điều trị nội khoa."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Người bệnh tỉnh táo có quyền lựa chọn phương pháp khám bệnh, chữa bệnh sau khi được cung cấp thông tin, giải thích và tư vấn đầy đủ. Nếu từ chối phương pháp được đề xuất, người bệnh phải cam kết tự chịu trách nhiệm bằng văn bản theo Điều 13; không thể ép buộc phẫu thuật khi không thuộc trường hợp bắt buộc chữa bệnh.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 5; Điều 11 và Điều 13 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Quyền từ chối khám bệnh, chữa bệnh",
+    "question": "Xét các trường hợp: (1) Người bệnh đã uống rượu, đấm vào mặt bác sỹ đang khám bệnh; (2) Người nhà người bệnh chửi bới, xúc phạm bác sỹ; (3) Người bệnh yêu cầu tiêm filler vượt quy định chuyên môn kỹ thuật; (4) Ông T tỉnh táo, bị đái tháo đường, đường huyết rất cao, được bác sỹ tư vấn và vận động nhiều lần nhưng vẫn không tiêm insulin, chỉ uống thuốc nam, có nguy cơ hôn mê sâu. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu trường hợp người hành nghề được từ chối?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C (3 trường hợp: 1, 3 và 4). Khoản 3 Điều 40 cho phép từ chối khi người bệnh hoặc thân nhân có hành vi xâm phạm thân thể, sức khỏe, tính mạng người hành nghề; khoản 4 cho phép từ chối yêu cầu phương pháp không phù hợp chuyên môn; khoản 5 cho phép từ chối khi người bệnh không chấp hành chỉ định sau tư vấn, vận động mà có nguy cơ gây hại sức khỏe, tính mạng. Chỉ chửi bới, xúc phạm ở trường hợp (2) chưa phải một trong các căn cứ này.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 6; Điều 40 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Chính thể cộng hòa đại nghị",
+    "question": "Điểm khác biệt giữa chính thể cộng hòa đại nghị so với cộng hòa tổng thống là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chính phủ do Nghị viện thành lập và phải chịu trách nhiệm trước Nghị viện."
+      },
+      {
+        "id": "B",
+        "text": "Chính phủ chịu trách nhiệm trước Nghị viện, Tổng thống đứng đầu Chính phủ."
+      },
+      {
+        "id": "C",
+        "text": "Tổng thống vừa là nguyên thủ quốc gia, vừa trực tiếp đứng đầu Chính phủ."
+      },
+      {
+        "id": "D",
+        "text": "Nghị viện do nhân dân bầu ra và có quyền ban hành luật, kiểm soát hành pháp."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Trong chính thể cộng hòa đại nghị, Chính phủ hình thành dựa trên tương quan lực lượng trong Nghị viện và chịu trách nhiệm chính trị trước Nghị viện. Trong cộng hòa tổng thống, Tổng thống thường đồng thời đứng đầu hành pháp và Chính phủ không phụ thuộc vào sự tín nhiệm của Nghị viện theo mô hình đại nghị.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 7",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Các hình thức thực hiện pháp luật",
+    "question": "Bác sỹ M biết bác sỹ đồng nghiệp thường xuyên gợi ý người bệnh đến phòng khám tư để khám bệnh, nên đã báo cáo cho trưởng khoa xử lý. Hành vi của bác sỹ M là hình thức thực hiện pháp luật nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sử dụng pháp luật."
+      },
+      {
+        "id": "B",
+        "text": "Thi hành pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Áp dụng pháp luật."
+      },
+      {
+        "id": "D",
+        "text": "Tuân thủ pháp luật."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Người hành nghề có nghĩa vụ thông báo với người có thẩm quyền về người hành nghề có hành vi lừa dối người bệnh hoặc vi phạm Luật. Việc chủ động báo cáo để thực hiện nghĩa vụ pháp lý là thi hành pháp luật.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 8; khoản 6 Điều 45 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Trách nhiệm trong hỗ trợ khám chữa bệnh từ xa",
+    "question": "Bệnh viện A ký thỏa thuận để Bệnh viện tỉnh B hỗ trợ khám bệnh, chữa bệnh từ xa. Qua hệ thống trực tuyến, bác sỹ của Bệnh viện tỉnh B tư vấn hướng điều trị; bác sỹ H của Bệnh viện A trực tiếp khám, chỉ định thuốc và theo dõi người bệnh. Sau đó người bệnh gặp biến chứng do điều trị. Theo Luật Khám bệnh, chữa bệnh năm 2023, ai chịu trách nhiệm về kết quả khám bệnh, chữa bệnh?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bác sỹ Bệnh viện tỉnh B, vì là người đã đưa ra hướng điều trị cho ca bệnh."
+      },
+      {
+        "id": "B",
+        "text": "Bác sỹ của hai bệnh viện, mỗi người chịu trách nhiệm phần việc của mình."
+      },
+      {
+        "id": "C",
+        "text": "Bệnh viện tỉnh B, vì đã ký thỏa thuận và thu chi phí hỗ trợ khám bệnh từ xa."
+      },
+      {
+        "id": "D",
+        "text": "Bác sỹ H, vì là người trực tiếp khám bệnh, chữa bệnh tại cơ sở được hỗ trợ."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khoản 2 Điều 80 Luật Khám bệnh, chữa bệnh 2023 quy định trong hỗ trợ khám bệnh, chữa bệnh từ xa giữa các cơ sở, người hành nghề trực tiếp khám bệnh, chữa bệnh tại cơ sở được hỗ trợ phải chịu trách nhiệm về kết quả khám bệnh, chữa bệnh của mình. Bác sỹ H là người trực tiếp khám, chỉ định thuốc và theo dõi người bệnh tại Bệnh viện A.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 9; khoản 2 Điều 80 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D16-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Xử lý trường hợp tử vong",
+    "question": "Bà Tư tử vong tại Bệnh viện K. Thân nhân đã đến bệnh viện nhưng từ chối việc tiếp nhận thi thể. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện phải làm gì?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Báo UBND cấp xã nơi bệnh viện đặt trụ sở trong vòng 24 giờ kể từ khi bà Tư tử vong."
+      },
+      {
+        "id": "B",
+        "text": "Vận động thân nhân trong 48 giờ rồi mới báo UBND cấp xã nơi bệnh viện đặt trụ sở."
+      },
+      {
+        "id": "C",
+        "text": "Báo UBND cấp xã nơi bà Tư cư trú trong 24 giờ kể từ khi bà Tư tử vong để mai táng."
+      },
+      {
+        "id": "D",
+        "text": "Báo UBND cấp xã nơi bệnh viện đặt trụ sở để mai táng trong 48 giờ kể từ khi tử vong."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Điểm b khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023 quy định khi người bệnh tử vong tại cơ sở mà không có người nhận hoặc thân nhân từ chối tiếp nhận, cơ sở phải thông báo UBND cấp xã nơi đặt trụ sở trong vòng 24 giờ kể từ khi người bệnh tử vong. UBND cấp xã có trách nhiệm tiếp nhận và tổ chức mai táng trong thời hạn chậm nhất 48 giờ kể từ khi nhận thông báo.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 16 – Câu 10; khoản 2 Điều 73 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
   }
 ]

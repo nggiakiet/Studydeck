@@ -153,5 +153,160 @@
     "explanation": "Đáp án A. Điểm c khoản 2 Điều 32 Luật Khám bệnh, chữa bệnh 2023 yêu cầu thực hiện thủ tục gia hạn ít nhất 60 ngày trước thời điểm giấy phép hành nghề hết hạn, trừ trường hợp khác theo quy định của Chính phủ. Bác sỹ Mai chỉ nộp trước 15 ngày; đề bài cũng loại trừ ốm đau, tai nạn và trường hợp bất khả kháng nên không đáp ứng điều kiện về thời hạn.",
     "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 5, trang 2",
     "needsReview": false
+  },
+  {
+    "id": "PLDC-D1-C6",
+    "subject": "Pháp luật đại cương",
+    "topic": "Văn bản quy phạm pháp luật",
+    "question": "Chủ tịch nước có quyền ban hành văn bản quy phạm pháp luật nào trong các văn bản sau đây: (1) Hiến pháp; (2) Nghị định; (3) Nghị quyết; (4) Thông tư; (5) Lệnh; (6) Luật; (7) Quyết định; (8) Pháp lệnh?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "(5), (7) và (8)."
+      },
+      {
+        "id": "B",
+        "text": "(5) và (7)."
+      },
+      {
+        "id": "C",
+        "text": "(2), (5) và (7)."
+      },
+      {
+        "id": "D",
+        "text": "(3) và (7)."
+      }
+    ],
+    "correctAnswer": [
+      "B"
+    ],
+    "explanation": "Đáp án B. Chủ tịch nước ban hành Lệnh và Quyết định. Hiến pháp, luật và nghị quyết thuộc thẩm quyền của Quốc hội; pháp lệnh thuộc Ủy ban Thường vụ Quốc hội; nghị định thuộc Chính phủ; thông tư thuộc các chủ thể được luật quy định. Vì vậy chọn (5) và (7).",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 6, trang 3; Điều 4 Luật Ban hành văn bản quy phạm pháp luật",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D1-C7",
+    "subject": "Pháp luật đại cương",
+    "topic": "Cấu thành vi phạm pháp luật",
+    "question": "Bác sỹ P không đọc kỹ y lệnh nên kê đơn sai liều thuốc, khiến một người bệnh bị suy thận cấp. Dữ kiện nào thuộc mặt khách quan của vi phạm pháp luật?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bác sỹ P cẩu thả, không đọc kỹ y lệnh trước khi kê đơn thuốc."
+      },
+      {
+        "id": "B",
+        "text": "Bác sỹ P đủ tuổi, có năng lực trách nhiệm pháp lý và có giấy phép hành nghề."
+      },
+      {
+        "id": "C",
+        "text": "Việc kê sai liều, hậu quả suy thận cấp và mối quan hệ nhân quả."
+      },
+      {
+        "id": "D",
+        "text": "Quyền được bảo vệ sức khỏe của người bệnh bị hành vi xâm hại."
+      }
+    ],
+    "correctAnswer": [
+      "C"
+    ],
+    "explanation": "Đáp án C. Mặt khách quan phản ánh biểu hiện bên ngoài của vi phạm pháp luật, gồm hành vi trái pháp luật, hậu quả và mối quan hệ nhân quả giữa hành vi với hậu quả (cùng các dấu hiệu khách quan khác nếu có). Sự cẩu thả là lỗi thuộc mặt chủ quan; năng lực trách nhiệm pháp lý thuộc chủ thể; quyền bị xâm hại là khách thể.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 7, trang 3",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D1-C8",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hồ sơ bệnh án",
+    "question": "Bà M đã ra viện, hồ sơ bệnh án của bà đã chuyển lưu trữ. Theo Luật Khám bệnh, chữa bệnh năm 2023, đề nghị nào được bệnh viện đáp ứng đúng quy định?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Con gái bà M (không là người đại diện) đề nghị sao chụp toàn bộ hồ sơ bệnh án."
+      },
+      {
+        "id": "B",
+        "text": "Sinh viên thực tập mượn hồ sơ mang về nhà để làm báo cáo nghiên cứu khoa học."
+      },
+      {
+        "id": "C",
+        "text": "Công ty bảo hiểm của bà M đề nghị cung cấp bản sao để giải quyết bồi thường."
+      },
+      {
+        "id": "D",
+        "text": "Đại diện cơ quan bảo hiểm xã hội mượn hồ sơ bệnh án tại chỗ để đọc, ghi chép."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Theo khoản 4 Điều 69 Luật Khám bệnh, chữa bệnh 2023, đại diện cơ quan bảo hiểm xã hội được mượn hồ sơ bệnh án đã hoàn thành điều trị và chuyển lưu trữ tại chỗ để đọc, ghi chép hoặc đề nghị cấp bản sao phục vụ nhiệm vụ được giao, khi có sự đồng ý của cơ sở khám bệnh, chữa bệnh. Sinh viên cũng chỉ được mượn tại chỗ và phải có sự đồng ý của cơ sở; không được mang hồ sơ về nhà. Người thân không đương nhiên có quyền sao chụp toàn bộ hồ sơ.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 8, trang 3; khoản 4 Điều 69 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D1-C9",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hành vi bị nghiêm cấm trong khám bệnh, chữa bệnh",
+    "question": "Bác sỹ T vừa làm việc tại Bệnh viện tỉnh H, vừa làm chủ một phòng khám tư (đã đăng ký hành nghề hợp pháp ở cả hai nơi). Khi khám ở bệnh viện, T thường chê ở đây đông, máy cũ, rồi phát danh thiếp, mời người bệnh tối sang phòng khám của mình để được khám kỹ hơn. Hành vi của T thuộc hành vi bị nghiêm cấm nào?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lợi dụng kiến thức y học để quảng cáo gian dối về khám bệnh, chữa bệnh."
+      },
+      {
+        "id": "B",
+        "text": "Xâm phạm quyền được lựa chọn trong khám bệnh, chữa bệnh của người bệnh."
+      },
+      {
+        "id": "C",
+        "text": "Người hành nghề có hành vi nhũng nhiễu trong khám bệnh, chữa bệnh."
+      },
+      {
+        "id": "D",
+        "text": "Gợi ý chuyển người bệnh tới cơ sở khám bệnh, chữa bệnh khác nhằm trục lợi."
+      }
+    ],
+    "correctAnswer": [
+      "D"
+    ],
+    "explanation": "Đáp án D. Khoản 9 Điều 7 Luật Khám bệnh, chữa bệnh 2023 nghiêm cấm việc gợi ý chuyển người bệnh tới cơ sở khám bệnh, chữa bệnh khác hoặc hành vi khác nhằm trục lợi. Việc bác sỹ dùng vị trí khám tại bệnh viện để lôi kéo người bệnh sang phòng khám do mình làm chủ thể hiện mục đích trục lợi.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 9, trang 4; khoản 9 Điều 7 Luật Khám bệnh, chữa bệnh 2023",
+    "needsReview": false
+  },
+  {
+    "id": "PLDC-D1-C10",
+    "subject": "Pháp luật đại cương",
+    "topic": "Cấu trúc quy phạm pháp luật",
+    "question": "“Cơ sở khám bệnh, chữa bệnh bị đình chỉ toàn bộ hoạt động khi hết thời hạn đình chỉ mà không hoàn thành việc khắc phục đầy đủ các nội dung yêu cầu tại văn bản đình chỉ thì bị thu hồi giấy phép hoạt động.” Bộ phận “bị thu hồi giấy phép hoạt động” là",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chế tài."
+      },
+      {
+        "id": "B",
+        "text": "Giả định."
+      },
+      {
+        "id": "C",
+        "text": "Quy định."
+      },
+      {
+        "id": "D",
+        "text": "Khách thể."
+      }
+    ],
+    "correctAnswer": [
+      "A"
+    ],
+    "explanation": "Đáp án A. Chế tài là bộ phận nêu hậu quả pháp lý bất lợi mà chủ thể phải gánh chịu khi không thực hiện đúng quy định. Cụm “bị thu hồi giấy phép hoạt động” xác định hậu quả pháp lý đối với cơ sở không khắc phục đầy đủ vi phạm, nên là chế tài.",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 10, trang 4",
+    "needsReview": false
   }
 ]

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "PLDC-D1-C1",
+    "subject": "Pháp luật đại cương",
+    "topic": "Luật Khám bệnh, chữa bệnh 2023",
+    "question": "Xét các trường hợp sau: (1) Bác sỹ A không hành nghề 26 tháng liên tục vì đi học bác sỹ nội trú; (2) Điều dưỡng B không hành nghề 25 tháng liên tục vì đi lao động ở nước ngoài; (3) Trong thời hạn giấy phép hành nghề, bác sỹ C lần thứ hai bị Hội đồng chuyên môn xác định có sai sót đến mức phải đình chỉ hành nghề; (4) Bác sỹ E tự đề nghị thu hồi giấy phép hành nghề; (5) Y sỹ F bị Tòa án tuyên bố mất năng lực hành vi dân sự. Theo Luật Khám bệnh, chữa bệnh năm 2023, có bao nhiêu trường hợp bị thu hồi giấy phép hành nghề?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": [],
+    "explanation": "",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 1, trang 1",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D1-C2",
+    "subject": "Pháp luật đại cương",
+    "topic": "Trách nhiệm bồi thường",
+    "question": "Sinh viên thực tập lâm sàng có sai sót chuyên môn kỹ thuật khi thực hiện thủ thuật dưới sự giám sát của bác sỹ hướng dẫn, gây tai biến cho người bệnh. Theo Luật Khám bệnh, chữa bệnh năm 2023, ai có trách nhiệm bồi thường cho người bệnh?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bác sỹ hướng dẫn, vì là người trực tiếp giám sát sinh viên thực tập."
+      },
+      {
+        "id": "B",
+        "text": "Cơ sở khám bệnh, chữa bệnh, vì chịu trách nhiệm về kết quả điều trị."
+      },
+      {
+        "id": "C",
+        "text": "Cơ sở đào tạo, vì người gây ra sai sót đang là sinh viên của trường."
+      },
+      {
+        "id": "D",
+        "text": "Sinh viên, vì là người trực tiếp thực hiện thủ thuật dẫn đến tai biến."
+      }
+    ],
+    "correctAnswer": [],
+    "explanation": "",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 2, trang 1",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D1-C3",
+    "subject": "Pháp luật đại cương",
+    "topic": "Hội đồng chuyên môn",
+    "question": "Ông D tử vong sau ca mổ tại Bệnh viện đa khoa tỉnh X. Hội đồng chuyên môn do bệnh viện thành lập kết luận bác sỹ trực tiếp điều trị không có sai sót chuyên môn kỹ thuật. Vợ ông D không đồng ý và làm đơn đề nghị xem xét lại. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bệnh viện phải lập hội đồng với thành phần khác với hội đồng trước đó."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ có thể khởi kiện ra Tòa án mà không còn cách giải quyết nào khác."
+      },
+      {
+        "id": "C",
+        "text": "Được đề nghị Sở Y tế thành lập hội đồng chuyên môn để xem xét lại."
+      },
+      {
+        "id": "D",
+        "text": "Được đề nghị Bộ Y tế thành lập hội đồng chuyên môn để đánh giá lại."
+      }
+    ],
+    "correctAnswer": [],
+    "explanation": "",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 3, trang 2",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D1-C4",
+    "subject": "Pháp luật đại cương",
+    "topic": "Người bệnh không xác định được thân nhân",
+    "question": "Ông X không có giấy tờ tùy thân, được người dân đưa vào bệnh viện. Sau thời gian điều trị, tình trạng bệnh của ông đã ổn định nhưng ông bị lú lẫn nặng, bệnh viện vẫn chưa xác định được thân nhân. Theo Luật Khám bệnh, chữa bệnh năm 2023, bệnh viện phải làm gì?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lập hồ sơ đề nghị đưa ông X vào cơ sở trợ giúp xã hội."
+      },
+      {
+        "id": "B",
+        "text": "Tiếp tục chăm sóc ông X đến khi tìm được thân nhân."
+      },
+      {
+        "id": "C",
+        "text": "Bàn giao ông X cho Ủy ban nhân dân cấp xã nơi bệnh viện đặt trụ sở."
+      },
+      {
+        "id": "D",
+        "text": "Cho ông X ra viện như người bệnh bình thường khi đã ổn định."
+      }
+    ],
+    "correctAnswer": [],
+    "explanation": "",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 4, trang 2",
+    "needsReview": true
+  },
+  {
+    "id": "PLDC-D1-C5",
+    "subject": "Pháp luật đại cương",
+    "topic": "Gia hạn giấy phép hành nghề",
+    "question": "Giấy phép hành nghề của bác sỹ Mai hết hạn ngày 01/3/2027. Ngày 15/02/2027, chị nộp hồ sơ gia hạn (đủ giờ cập nhật kiến thức y khoa liên tục và đủ sức khỏe); chị không bị ốm đau, tai nạn hay gặp trường hợp bất khả kháng. Theo Luật Khám bệnh, chữa bệnh năm 2023, nhận định nào đúng?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không đáp ứng điều kiện gia hạn, vì phải nộp ít nhất 60 ngày trước khi hết hạn."
+      },
+      {
+        "id": "B",
+        "text": "Phải đề nghị cấp mới, vì giấy phép hành nghề sẽ hết hạn khi đang xử lý hồ sơ."
+      },
+      {
+        "id": "C",
+        "text": "Được gia hạn, vì chị đã nộp hồ sơ trước ngày giấy phép hành nghề hết hạn."
+      },
+      {
+        "id": "D",
+        "text": "Được gia hạn, vì chị đã đáp ứng đủ yêu cầu cập nhật kiến thức và sức khỏe."
+      }
+    ],
+    "correctAnswer": [],
+    "explanation": "",
+    "source": "PDF đề giữa kỳ Pháp luật đại cương, Đề 1 – Câu 5, trang 2",
+    "needsReview": true
+  }
+]
